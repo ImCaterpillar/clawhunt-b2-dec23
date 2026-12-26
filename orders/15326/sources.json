@@ -1,0 +1,14 @@
+{
+  "authorship": "使用 Codex 辅助制作本题起始画布、参考游戏、自动测试、说明和试玩记录。",
+  "files": {
+    "starter/index.html": "独立起始画布",
+    "reference/index.html": "本题页面和操作按钮",
+    "reference/bridge.js": "本题原创桥距、节拍规则、角色、星空、山景和机关，使用 Canvas 绘制",
+    "tests/run.cjs": "本题浏览器试玩程序",
+    "evidence/": "本地执行产生的截图、状态记录和文件校验表",
+    "requirements.md": "平台题面按原文保留，玩法规格为本题设计，平台原文权利按发单方约定处理。"
+  },
+  "permission": "接收方可对本包自制代码、关卡、画面、说明、截图及测试记录永久免费复制、分发、改写加工、制作衍生作品和构建数据集，用于商业与非商业 AI 模型训练及评测，并可授权协作方为上述目的使用。",
+  "external_assets": [],
+  "tools": "测试外部安装，包内未分发工具和字体。Node.js https://github.com/nodejs/node/blob/main/LICENSE ，Playwright https://github.com/microsoft/playwright/blob/main/LICENSE ，Chrome https://www.google.com/chrome/terms/ 。"
+}

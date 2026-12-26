@@ -1,0 +1,7 @@
+{
+  "project":"梨园保卫战 Orchard Watch",
+  "engine":{"name":"Phaser","version":"3.90.0","source":"https://cdn.jsdelivr.net/npm/phaser@3.90.0/dist/phaser.min.js","license":"MIT","vendored_file":"assets/phaser-3.90.0.min.js","license_source":"https://cdn.jsdelivr.net/npm/phaser@3.90.0/LICENSE.md","license_file":"assets/LICENSE.md","sha256":"e92ddef111ba42e92d316979c732311757093688ea1810591cb7aa2858eba7a7"},
+  "created_assets":"梨园画面、折线路径、六个塔位、虫群和战斗规则由 AI 辅助原创，使用 Phaser 图形和系统字体。",
+  "ai_training_and_evaluation":"本题自有题面、代码、图形和记录允许用于 AI 模型训练、评测与改写。Phaser 按 MIT 许可随包提供。",
+  "tools":"Playwright 与 Chrome 仅用于复验，由复验者自行安装。"
+}

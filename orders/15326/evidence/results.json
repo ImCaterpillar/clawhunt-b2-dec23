@@ -1,0 +1,265 @@
+{
+  "browser": "159.0.8154.113",
+  "node": "v24.24.0",
+  "driver": "1.56.1",
+  "runs": [
+    {
+      "width": 390,
+      "variant": 0,
+      "input": "touch",
+      "route": "aedadaudeaaawdwuaeadad",
+      "landings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "errors": [],
+      "seed": "0",
+      "lives": 3,
+      "index": 17,
+      "turn": 22,
+      "cores": [
+        1,
+        7,
+        13
+      ],
+      "won": true,
+      "failed": false,
+      "busy": false,
+      "message": "星桥接通，三颗星核已送达。"
+    },
+    {
+      "width": 390,
+      "variant": 1,
+      "input": "touch",
+      "route": "deaaawdwuaeadaduaedada",
+      "landings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "errors": [],
+      "seed": "1",
+      "lives": 3,
+      "index": 17,
+      "turn": 22,
+      "cores": [
+        1,
+        7,
+        13
+      ],
+      "won": true,
+      "failed": false,
+      "busy": false,
+      "message": "星桥接通，三颗星核已送达。"
+    },
+    {
+      "width": 390,
+      "variant": 2,
+      "input": "touch",
+      "route": "wwaeadaduaedadwawudeaaad",
+      "landings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "errors": [],
+      "seed": "2",
+      "lives": 3,
+      "index": 17,
+      "turn": 24,
+      "cores": [
+        1,
+        7,
+        13
+      ],
+      "won": true,
+      "failed": false,
+      "busy": false,
+      "message": "星桥接通，三颗星核已送达。"
+    },
+    {
+      "width": 1180,
+      "variant": 0,
+      "input": "keyboard",
+      "route": "aedadaudeaaawdwuaeadad",
+      "landings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "errors": [],
+      "seed": "0",
+      "lives": 3,
+      "index": 17,
+      "turn": 22,
+      "cores": [
+        1,
+        7,
+        13
+      ],
+      "won": true,
+      "failed": false,
+      "busy": false,
+      "message": "星桥接通，三颗星核已送达。"
+    },
+    {
+      "width": 1180,
+      "variant": 1,
+      "input": "keyboard",
+      "route": "deaaawdwuaeadaduaedada",
+      "landings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "errors": [],
+      "seed": "1",
+      "lives": 3,
+      "index": 17,
+      "turn": 22,
+      "cores": [
+        1,
+        7,
+        13
+      ],
+      "won": true,
+      "failed": false,
+      "busy": false,
+      "message": "星桥接通，三颗星核已送达。"
+    },
+    {
+      "width": 1180,
+      "variant": 2,
+      "input": "keyboard",
+      "route": "wwaeadaduaedadwawudeaaad",
+      "landings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "errors": [],
+      "seed": "2",
+      "lives": 3,
+      "index": 17,
+      "turn": 24,
+      "cores": [
+        1,
+        7,
+        13
+      ],
+      "won": true,
+      "failed": false,
+      "busy": false,
+      "message": "星桥接通，三颗星核已送达。"
+    }
+  ],
+  "checks": {
+    "log": [
+      {
+        "route": "wadadaudeaaawdwuaeadad",
+        "reason": "旗台缺少星核"
+      },
+      {
+        "route": "aedaw",
+        "reason": "裂台坍塌"
+      },
+      {
+        "route": "aedwww",
+        "reason": "脚下电闸启动"
+      },
+      {
+        "route": "wwwwwwwwwwwwwwwwwwwwwwwwww",
+        "reason": "能量耗尽"
+      }
+    ],
+    "lossLock": true,
+    "restart": true,
+    "noDoubleCollection": true,
+    "starter": true
+  }
+}

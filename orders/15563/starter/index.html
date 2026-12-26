@@ -1,0 +1,18 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>浮冰起始工程</title><style>body{background:#102a3c;color:white;text-align:center}canvas{width:min(95vw,850px)}</style>
+<h1>浮冰起始工程</h1><canvas width="850" height="425"></canvas><p>用左右方向键在冰台上移动橙色定位球。</p>
+<script src="../vendor/playcanvas.min.js"></script><script>
+const app=new pc.Application(document.querySelector('canvas'));
+const eye=new pc.Entity('Camera');eye.addComponent('camera',{clearColor:new pc.Color(.22,.58,.73)});eye.setPosition(0,2,6);eye.lookAt(0,0,0);app.root.addChild(eye);
+app.scene.ambientLight=new pc.Color(1,1,1);
+function piece(kind,color){
+  const entity=new pc.Entity(kind);entity.addComponent('render',{type:kind});
+  const mat=new pc.StandardMaterial();mat.diffuse=new pc.Color().fromString(color);mat.update();entity.render.material=mat;app.root.addChild(entity);return entity;
+}
+const ice=piece('box','#b9f6ff');ice.setLocalScale(5,.5,2);
+const marker=piece('sphere','#ff782f');marker.setPosition(0,.75,0);
+window.onkeydown=e=>{
+  const dir=Number(e.key==='ArrowRight')-Number(e.key==='ArrowLeft');
+  marker.setPosition(Math.max(-2,Math.min(2,marker.getPosition().x+dir*.5)),.75,0);
+};
+app.start();
+</script></html>

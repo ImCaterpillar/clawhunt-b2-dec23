@@ -1,0 +1,7 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>梨园 · 起始地图</title><link rel="icon" href="data:,"><style>body{background:#103d2d;color:#fff3c9;max-width:900px;margin:auto}canvas{width:100%!important;height:auto!important}</style></head><body><h1>梨园 · 起始地图</h1><div id="map"></div><script src="../assets/phaser-3.90.0.min.js"></script><script>
+function create(){
+  const g=this.add.graphics();g.lineStyle(48,0xeac487).beginPath().moveTo(0,108).lineTo(250,108).lineTo(250,356).lineTo(558,356).lineTo(558,108).lineTo(900,108).strokePath();
+  for(const [x,y] of [[142,210],[351,184],[415,444],[457,265],[662,222],[776,208]])g.fillStyle(0x123f37).fillCircle(x,y,39);
+}
+new Phaser.Game({type:Phaser.CANVAS,width:900,height:514,parent:'map',scene:{create},backgroundColor:'#32694f',audio:{noAudio:true}});
+</script></body></html>

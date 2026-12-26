@@ -1,0 +1,342 @@
+{
+  "chrome": "159.0.8154.113",
+  "offline": true,
+  "cases": [
+    {
+      "input": "desktop",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "states": {
+        "wrongPhase": {
+          "mode": "dead",
+          "level": 1,
+          "x": -2.81,
+          "y": -3.43,
+          "phase": 2,
+          "land": -1,
+          "charged": true,
+          "count": 1,
+          "errors": 1,
+          "reason": "落点颜色不符",
+          "broken": []
+        },
+        "noDash": {
+          "mode": "dead",
+          "level": 1,
+          "x": 1.47,
+          "y": -3.49,
+          "phase": 2,
+          "land": -1,
+          "charged": true,
+          "count": 1,
+          "errors": 2,
+          "reason": "",
+          "broken": []
+        },
+        "first1": {
+          "mode": "play",
+          "level": 1,
+          "x": -4.74,
+          "y": 0.6,
+          "phase": 1,
+          "land": 1,
+          "charged": true,
+          "count": 1,
+          "errors": 2,
+          "reason": "",
+          "broken": []
+        },
+        "dash1": {
+          "mode": "play",
+          "level": 1,
+          "x": 1.13,
+          "y": 1.2,
+          "phase": 2,
+          "land": 2,
+          "charged": true,
+          "count": 1,
+          "errors": 2,
+          "reason": "",
+          "broken": []
+        },
+        "last1": {
+          "mode": "play",
+          "level": 1,
+          "x": 4.82,
+          "y": 1.9,
+          "phase": 1,
+          "land": 3,
+          "charged": true,
+          "count": 2,
+          "errors": 2,
+          "reason": "",
+          "broken": []
+        },
+        "end1": {
+          "mode": "next",
+          "level": 1,
+          "x": 9.37,
+          "y": 2.4,
+          "phase": 1,
+          "land": 4,
+          "charged": true,
+          "count": 2,
+          "errors": 2,
+          "reason": "",
+          "broken": []
+        },
+        "crumble": {
+          "mode": "dead",
+          "level": 2,
+          "x": -4.83,
+          "y": -3.51,
+          "phase": 2,
+          "land": -1,
+          "charged": true,
+          "count": 1,
+          "errors": 3,
+          "reason": "浮台碎裂",
+          "broken": [
+            1
+          ]
+        },
+        "first2": {
+          "mode": "play",
+          "level": 2,
+          "x": -4.83,
+          "y": 0.75,
+          "phase": 2,
+          "land": 1,
+          "charged": true,
+          "count": 1,
+          "errors": 3,
+          "reason": "",
+          "broken": []
+        },
+        "dash2": {
+          "mode": "play",
+          "level": 2,
+          "x": 1.22,
+          "y": 1.25,
+          "phase": 1,
+          "land": 2,
+          "charged": true,
+          "count": 1,
+          "errors": 3,
+          "reason": "",
+          "broken": []
+        },
+        "last2": {
+          "mode": "play",
+          "level": 2,
+          "x": 4.91,
+          "y": 1.85,
+          "phase": 2,
+          "land": 3,
+          "charged": true,
+          "count": 2,
+          "errors": 3,
+          "reason": "",
+          "broken": []
+        },
+        "end2": {
+          "mode": "won",
+          "level": 2,
+          "x": 9.37,
+          "y": 2.65,
+          "phase": 1,
+          "land": 4,
+          "charged": true,
+          "count": 2,
+          "errors": 3,
+          "reason": "",
+          "broken": []
+        },
+        "reset": {
+          "mode": "play",
+          "level": 1,
+          "x": -9.6,
+          "y": 0,
+          "phase": 1,
+          "land": 0,
+          "charged": true,
+          "count": 0,
+          "errors": 0,
+          "reason": "",
+          "broken": []
+        }
+      },
+      "pageErrors": []
+    },
+    {
+      "input": "touch",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "states": {
+        "wrongPhase": {
+          "mode": "dead",
+          "level": 1,
+          "x": -2.63,
+          "y": -3.43,
+          "phase": 2,
+          "land": -1,
+          "charged": true,
+          "count": 1,
+          "errors": 1,
+          "reason": "落点颜色不符",
+          "broken": []
+        },
+        "noDash": {
+          "mode": "dead",
+          "level": 1,
+          "x": 1.65,
+          "y": -3.49,
+          "phase": 2,
+          "land": -1,
+          "charged": true,
+          "count": 1,
+          "errors": 2,
+          "reason": "",
+          "broken": []
+        },
+        "first1": {
+          "mode": "play",
+          "level": 1,
+          "x": -4.83,
+          "y": 0.6,
+          "phase": 1,
+          "land": 1,
+          "charged": true,
+          "count": 1,
+          "errors": 2,
+          "reason": "",
+          "broken": []
+        },
+        "dash1": {
+          "mode": "play",
+          "level": 1,
+          "x": 1.04,
+          "y": 1.2,
+          "phase": 2,
+          "land": 2,
+          "charged": true,
+          "count": 1,
+          "errors": 2,
+          "reason": "",
+          "broken": []
+        },
+        "last1": {
+          "mode": "play",
+          "level": 1,
+          "x": 4.73,
+          "y": 1.9,
+          "phase": 1,
+          "land": 3,
+          "charged": true,
+          "count": 2,
+          "errors": 2,
+          "reason": "",
+          "broken": []
+        },
+        "end1": {
+          "mode": "next",
+          "level": 1,
+          "x": 9.37,
+          "y": 2.4,
+          "phase": 1,
+          "land": 4,
+          "charged": true,
+          "count": 2,
+          "errors": 2,
+          "reason": "",
+          "broken": []
+        },
+        "crumble": {
+          "mode": "dead",
+          "level": 2,
+          "x": -4.92,
+          "y": -3.51,
+          "phase": 2,
+          "land": -1,
+          "charged": true,
+          "count": 1,
+          "errors": 3,
+          "reason": "浮台碎裂",
+          "broken": [
+            1
+          ]
+        },
+        "first2": {
+          "mode": "play",
+          "level": 2,
+          "x": -4.92,
+          "y": 0.75,
+          "phase": 2,
+          "land": 1,
+          "charged": true,
+          "count": 1,
+          "errors": 3,
+          "reason": "",
+          "broken": []
+        },
+        "dash2": {
+          "mode": "play",
+          "level": 2,
+          "x": 1.13,
+          "y": 1.25,
+          "phase": 1,
+          "land": 2,
+          "charged": true,
+          "count": 1,
+          "errors": 3,
+          "reason": "",
+          "broken": []
+        },
+        "last2": {
+          "mode": "play",
+          "level": 2,
+          "x": 4.82,
+          "y": 1.85,
+          "phase": 2,
+          "land": 3,
+          "charged": true,
+          "count": 2,
+          "errors": 3,
+          "reason": "",
+          "broken": []
+        },
+        "end2": {
+          "mode": "won",
+          "level": 2,
+          "x": 9.37,
+          "y": 2.65,
+          "phase": 1,
+          "land": 4,
+          "charged": true,
+          "count": 2,
+          "errors": 3,
+          "reason": "",
+          "broken": []
+        },
+        "reset": {
+          "mode": "play",
+          "level": 1,
+          "x": -9.6,
+          "y": 0,
+          "phase": 1,
+          "land": 0,
+          "charged": true,
+          "count": 0,
+          "errors": 0,
+          "reason": "",
+          "broken": []
+        }
+      },
+      "pageErrors": []
+    }
+  ]
+}

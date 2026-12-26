@@ -1,0 +1,325 @@
+{
+  "chrome": "159.0.8154.113",
+  "runs": [
+    {
+      "width": 1280,
+      "height": 800,
+      "spikes": {
+        "state": {
+          "mode": "lost",
+          "level": 1,
+          "x": 150,
+          "y": 436,
+          "sign": 1,
+          "grounded": true,
+          "keys": 1,
+          "falls": 1,
+          "reason": "触碰红刺"
+        },
+        "route": []
+      },
+      "missed_gate": {
+        "state": {
+          "mode": "play",
+          "level": 1,
+          "x": 937,
+          "y": 436,
+          "sign": 1,
+          "grounded": true,
+          "keys": 2,
+          "falls": 2,
+          "reason": ""
+        },
+        "route": [
+          [
+            116,
+            "Space"
+          ],
+          [
+            340,
+            "KeyX"
+          ],
+          [
+            494,
+            "Space"
+          ],
+          [
+            637,
+            "KeyX"
+          ]
+        ]
+      },
+      "rooms": [
+        {
+          "state": {
+            "mode": "clear",
+            "level": 1,
+            "x": 914,
+            "y": 436,
+            "sign": 1,
+            "grounded": true,
+            "keys": 3,
+            "falls": 2,
+            "reason": ""
+          },
+          "route": [
+            [
+              113,
+              "Space"
+            ],
+            [
+              292,
+              "KeyX"
+            ],
+            [
+              479,
+              "Space"
+            ],
+            [
+              637,
+              "KeyX"
+            ]
+          ]
+        },
+        {
+          "state": {
+            "mode": "clear",
+            "level": 2,
+            "x": 941,
+            "y": 436,
+            "sign": 1,
+            "grounded": true,
+            "keys": 3,
+            "falls": 2,
+            "reason": ""
+          },
+          "route": [
+            [
+              157,
+              "Space"
+            ],
+            [
+              322,
+              "KeyX"
+            ],
+            [
+              523,
+              "Space"
+            ],
+            [
+              659,
+              "KeyX"
+            ],
+            [
+              820,
+              "Space"
+            ]
+          ]
+        },
+        {
+          "state": {
+            "mode": "win",
+            "level": 3,
+            "x": 927,
+            "y": 436,
+            "sign": 1,
+            "grounded": true,
+            "keys": 3,
+            "falls": 2,
+            "reason": ""
+          },
+          "route": [
+            [
+              113,
+              "Space"
+            ],
+            [
+              292,
+              "KeyX"
+            ],
+            [
+              479,
+              "Space"
+            ],
+            [
+              637,
+              "KeyX"
+            ],
+            [
+              806,
+              "Space"
+            ]
+          ]
+        }
+      ],
+      "checked": [
+        "title",
+        "pause/resume",
+        "fall",
+        "restart",
+        "replay"
+      ],
+      "errors": []
+    },
+    {
+      "width": 760,
+      "height": 560,
+      "spikes": {
+        "state": {
+          "mode": "lost",
+          "level": 1,
+          "x": 150,
+          "y": 436,
+          "sign": 1,
+          "grounded": true,
+          "keys": 1,
+          "falls": 1,
+          "reason": "触碰红刺"
+        },
+        "route": []
+      },
+      "missed_gate": {
+        "state": {
+          "mode": "play",
+          "level": 1,
+          "x": 937,
+          "y": 436,
+          "sign": 1,
+          "grounded": true,
+          "keys": 2,
+          "falls": 2,
+          "reason": ""
+        },
+        "route": [
+          [
+            116,
+            "Space"
+          ],
+          [
+            340,
+            "KeyX"
+          ],
+          [
+            494,
+            "Space"
+          ],
+          [
+            637,
+            "KeyX"
+          ]
+        ]
+      },
+      "rooms": [
+        {
+          "state": {
+            "mode": "clear",
+            "level": 1,
+            "x": 914,
+            "y": 436,
+            "sign": 1,
+            "grounded": true,
+            "keys": 3,
+            "falls": 2,
+            "reason": ""
+          },
+          "route": [
+            [
+              113,
+              "Space"
+            ],
+            [
+              292,
+              "KeyX"
+            ],
+            [
+              479,
+              "Space"
+            ],
+            [
+              637,
+              "KeyX"
+            ]
+          ]
+        },
+        {
+          "state": {
+            "mode": "clear",
+            "level": 2,
+            "x": 941,
+            "y": 436,
+            "sign": 1,
+            "grounded": true,
+            "keys": 3,
+            "falls": 2,
+            "reason": ""
+          },
+          "route": [
+            [
+              157,
+              "Space"
+            ],
+            [
+              322,
+              "KeyX"
+            ],
+            [
+              523,
+              "Space"
+            ],
+            [
+              659,
+              "KeyX"
+            ],
+            [
+              820,
+              "Space"
+            ]
+          ]
+        },
+        {
+          "state": {
+            "mode": "win",
+            "level": 3,
+            "x": 927,
+            "y": 436,
+            "sign": 1,
+            "grounded": true,
+            "keys": 3,
+            "falls": 2,
+            "reason": ""
+          },
+          "route": [
+            [
+              113,
+              "Space"
+            ],
+            [
+              292,
+              "KeyX"
+            ],
+            [
+              479,
+              "Space"
+            ],
+            [
+              637,
+              "KeyX"
+            ],
+            [
+              806,
+              "Space"
+            ]
+          ]
+        }
+      ],
+      "checked": [
+        "title",
+        "pause/resume",
+        "fall",
+        "restart",
+        "replay"
+      ],
+      "errors": []
+    }
+  ]
+}

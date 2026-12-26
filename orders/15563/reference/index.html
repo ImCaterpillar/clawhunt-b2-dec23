@@ -1,0 +1,13 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>浮冰救援队</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#102a3c;color:#eff9f6;font:16px/1.55 system-ui,sans-serif}main{max-width:1050px;margin:auto;padding:24px}header,nav,.row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}h1{font-size:30px;margin:0;letter-spacing:3px}button{font:inherit;cursor:pointer;color:#15304a;background:#bdedea;border:0;border-radius:8px;padding:10px 16px;touch-action:manipulation}button:disabled{opacity:.45;cursor:default}button:enabled:hover{filter:brightness(1.1)}#reset{background:#23495f;color:#fff}#save{background:#ffb06f}nav button{flex:1;white-space:nowrap}canvas{width:100%;aspect-ratio:2/1;display:block;border-radius:12px}p{color:#c0d9e3;margin:12px 0}output{display:block;color:#ffcf90;margin:12px 0;min-height:28px}#clock{color:#ffce8d}.row{margin:12px 0;font-weight:600}#route{letter-spacing:2px}#route b{color:#feba76}#route span{opacity:.5}@media(max-width:610px){main{padding:12px}body,button{font-size:14px}h1{font-size:22px}button{padding:10px}nav{display:grid;grid-template-columns:1fr 1fr}p{font-size:14px}#route{letter-spacing:0}}
+</style>
+<main><header><h1>浮冰救援队</h1><button id="reset">重新出发</button></header>
+<div class="row"><span id="progress"></span><span id="saved"></span><span id="clock"></span></div>
+<canvas width="1000" height="500" aria-label="浮冰救援航道"></canvas>
+<div class="row"><span id="route"></span><span id="gap"></span></div>
+<output aria-live="polite"></output>
+<nav><button data-jump="1">1 · 短跳</button><button data-jump="2">2 · 中跳</button><button data-jump="3">3 · 远跳</button><button id="save">空格 · 救援</button></nav>
+<p>橙衣队员要把三只幼鸟送到红旗处。按航道数字选择跳距，落在有幼鸟的冰面后按空格接走它。可以越过相邻的短间隙，但漏救就无法完成任务。</p>
+<p>落在浮冰上后，冰面会在 6 秒内沉没。起点和终点安全。跳空、冰沉或漏救都要重新出发。可用数字键 1、2、3 和空格，或点屏幕按钮。</p></main>
+<script src="../vendor/playcanvas.min.js"></script><script src="rescue.js"></script></html>

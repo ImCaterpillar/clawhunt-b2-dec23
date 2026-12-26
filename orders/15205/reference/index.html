@@ -1,0 +1,8 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>折光群岛</title>
+<style>
+*{box-sizing:border-box}body{background:#11162b;color:#eef0ff;font:16px system-ui,sans-serif;margin:0}main{width:min(880px,96vw);margin:12px auto}header,nav{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:space-between}header{margin-bottom:10px}h1{font-size:clamp(23px,4vw,34px);margin:0}#stats{font-weight:700;color:#ffc579}canvas{display:block;width:100%;height:clamp(330px,58vh,580px);border-radius:18px}button{cursor:pointer;background:#303958;color:#f4f4ff;padding:12px 16px;font:inherit;font-weight:650;border:0;border-radius:12px;touch-action:manipulation}button:disabled{opacity:.5}button:focus-visible{outline:3px solid white}#start{background:#ffcb7e;color:#202744}nav{margin:10px 0;justify-content:start}#restart{margin-left:auto}#status{color:#87f4e3;min-height:1.5em;font-weight:bold;margin:8px 0}p{font-size:14px;line-height:1.65;margin:8px 0;color:#cdd1e6}#ahead{font-weight:600;margin:9px 0} @media(max-width:540px){body,button{font-size:14px}button{padding:10px}nav{gap:6px}#restart{margin-left:0}canvas{height:380px}}
+</style><main><header><h1>折光群岛</h1><span id="stats"></span></header>
+<canvas aria-label="三维浮岛航道"></canvas><div id="ahead"></div>
+<nav><button id="left">← 左移</button><button id="right">右移 →</button><button id="start">起跳</button><button id="view">俯视</button><button id="restart">重开</button></nav>
+<div id="status" role="status"></div><p>角色会连续弹跳。每跳可横移一格，落地前按反向可撤回。空格起跳或暂停，方向键选路。<br>实心台可落脚，空心台会塌陷。踩紫色机关会交换蓝台和橙台的虚实。收齐两枚金环再飞过终点。</p></main>
+<script src="../vendor/three.min.js"></script><script src="islands.js"></script><script src="flight.js"></script></html>

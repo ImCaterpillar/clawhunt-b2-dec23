@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>星桥跃迁 · 极夜瞭望站</title>
+<style>
+*{box-sizing:border-box}body{background:radial-gradient(ellipse at top,#213152,#080f21 80%);margin:0;min-height:100vh;color:#e5f6ff;font:15px system-ui}main{width:min(860px,95vw);margin:auto;padding:20px 0}header,section,nav{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}h1{font-size:26px;letter-spacing:4px;margin:0}small{color:#7ce8da}section{margin:14px 0;font-variant-numeric:tabular-nums}canvas{width:100%;display:block;border-radius:14px;outline:1px solid #456088}button{background:#263c60;color:#fff;cursor:pointer;padding:12px 10px;border:0;border-radius:9px;font:bold 15px system-ui;touch-action:manipulation}nav button{flex:1;white-space:nowrap}nav button:nth-child(2){background:#7ae5ce;color:#0e2641}output{display:block;margin:14px 0;color:#ffda8b;min-height:24px}p{color:#c1d3eb;line-height:1.7;margin:10px 0}button:disabled{opacity:.6}@media(max-width:550px){nav{display:grid;grid-template-columns:repeat(3,1fr)}body,button{font-size:14px}main{padding:12px 0}h1{font-size:21px}}
+</style>
+<main>
+<header><h1>星桥跃迁</h1><small>极夜瞭望站 · 专家</small><button id="reset">重开 R</button></header>
+<section><span id="layout"></span><span id="life"></span><span id="cores"></span><span id="clock"></span></section>
+<canvas width="800" height="520" aria-label="从左下向右，折返至中层，再向右到达顶层旗帜"></canvas>
+<output aria-live="polite"></output>
+<nav><button data-action="short">短跳 A</button><button data-action="long">长跳 D</button><button data-action="up">上跃 ↑</button><button data-action="wait">等一拍 W</button><button data-action="take">取星 E</button></nav>
+<p>沿箭头前进。短跳 114，长跳 150。台面标出下一拍的落点距离，误差最多 12。转角按 ↑ 上跃，落在金星处按 E 收取。</p>
+<p>红灯表示下一拍有电，先等到绿灯再跳。橙色裂台落地后必须立刻跳离。蓝色滑台会移动，按虚线框预判。每条命有 26 拍，集齐三颗星后落到旗台。</p>
+</main>
+<script src="bridge.js"></script></html>
