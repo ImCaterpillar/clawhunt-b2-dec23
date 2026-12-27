@@ -1,0 +1,25 @@
+{
+  "mutation": "terminal_event_double",
+  "replacements": 1,
+  "scenarios": [
+    {
+      "scenario": "basic.json",
+      "implementation_rc": 0,
+      "grader_rc": 1,
+      "caught": true
+    },
+    {
+      "scenario": "expired-late-payment.json",
+      "implementation_rc": 0,
+      "grader_rc": 1,
+      "caught": true
+    },
+    {
+      "scenario": "insufficient.json",
+      "implementation_rc": 0,
+      "grader_rc": 1,
+      "caught": true
+    }
+  ],
+  "caught_any": true
+}

@@ -1,0 +1,22 @@
+schema_version = "1.4"
+[task]
+name = "clawhunt/group-buy-recovery-16951"
+version = "2.0.0"
+description = "Recover a synthetic group-buy state with cutoff, inventory and notification invariants."
+authors = [{ name = "Caterpillar Engineering" }]
+keywords = ["recovery", "inventory", "idempotency", "race"]
+[metadata]
+difficulty = "hard"
+category = "backend"
+tags = ["state-machine", "inventory", "replay"]
+[environment]
+build_timeout_sec = 600.0
+cpus = 2
+memory_mb = 2048
+storage_mb = 4096
+network_mode = "public"
+[agent]
+timeout_sec = 1800.0
+[verifier]
+timeout_sec = 600.0
+environment_mode = "shared"

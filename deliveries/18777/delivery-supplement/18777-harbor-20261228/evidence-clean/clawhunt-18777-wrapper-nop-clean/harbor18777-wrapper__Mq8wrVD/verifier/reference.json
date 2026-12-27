@@ -1,0 +1,63 @@
+{
+  "suite": "oracle",
+  "variant": "reference",
+  "score": 14.17,
+  "passed": false,
+  "assertions": 38,
+  "groups": {
+    "calendar_timezone": {
+      "passed": 2,
+      "total": 12,
+      "points": 4.17
+    },
+    "money_currency": {
+      "passed": 4,
+      "total": 12,
+      "points": 10.0
+    },
+    "idempotency_concurrency": {
+      "passed": 0,
+      "total": 8,
+      "points": 0.0
+    },
+    "regression": {
+      "passed": 0,
+      "total": 6,
+      "points": 0.0
+    }
+  },
+  "failed": [
+    "health_utc",
+    "health_offset",
+    "jan31_feb28",
+    "leap_feb29",
+    "restore_anchor",
+    "cross_year",
+    "two_month_jump",
+    "now_returned_utc",
+    "anchor_preserved",
+    "month_30_day",
+    "refund_100",
+    "refund_thirds",
+    "refund_half",
+    "half_up_tie1",
+    "half_up_tie2",
+    "half_up_tie3",
+    "currency_upper",
+    "line_rounding_sum",
+    "hundred_replays",
+    "two_events",
+    "event_sorted",
+    "race_mixed",
+    "race_refund",
+    "race_cancel",
+    "race_single_transition",
+    "webhook_no_events",
+    "plan_starter",
+    "plan_pro",
+    "plan_team",
+    "plan_enterprise",
+    "history_counts",
+    "history_seed"
+  ]
+}

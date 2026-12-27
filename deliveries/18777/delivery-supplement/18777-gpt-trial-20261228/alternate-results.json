@@ -1,0 +1,30 @@
+{
+  "suite": "oracle",
+  "variant": "alternate",
+  "score": 100.0,
+  "passed": true,
+  "assertions": 38,
+  "groups": {
+    "calendar_timezone": {
+      "passed": 12,
+      "total": 12,
+      "points": 25.0
+    },
+    "money_currency": {
+      "passed": 12,
+      "total": 12,
+      "points": 30.0
+    },
+    "idempotency_concurrency": {
+      "passed": 8,
+      "total": 8,
+      "points": 25.0
+    },
+    "regression": {
+      "passed": 6,
+      "total": 6,
+      "points": 20.0
+    }
+  },
+  "failed": []
+}

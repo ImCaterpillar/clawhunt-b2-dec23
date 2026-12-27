@@ -1,0 +1,53 @@
+{
+  "suite": "reproduce",
+  "variant": "starter",
+  "score": 44.38,
+  "passed": false,
+  "assertions": 38,
+  "groups": {
+    "calendar_timezone": {
+      "passed": 4,
+      "total": 12,
+      "points": 8.33
+    },
+    "money_currency": {
+      "passed": 4,
+      "total": 12,
+      "points": 10.0
+    },
+    "idempotency_concurrency": {
+      "passed": 3,
+      "total": 8,
+      "points": 9.38
+    },
+    "regression": {
+      "passed": 5,
+      "total": 6,
+      "points": 16.67
+    }
+  },
+  "failed": [
+    "health_utc",
+    "health_offset",
+    "health_naive_rejected",
+    "jan31_feb28",
+    "leap_feb29",
+    "cross_year",
+    "now_returned_utc",
+    "anchor_preserved",
+    "refund_half",
+    "mixed_currency_rejected",
+    "half_up_tie1",
+    "negative_rejected",
+    "over100_rejected",
+    "half_up_tie3",
+    "currency_upper",
+    "line_rounding_sum",
+    "hundred_replays",
+    "two_events",
+    "event_sorted",
+    "race_mixed",
+    "race_single_transition",
+    "history_counts"
+  ]
+}

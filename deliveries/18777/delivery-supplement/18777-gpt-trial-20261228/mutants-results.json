@@ -1,0 +1,276 @@
+{
+  "suite": "mutants",
+  "mutants": [
+    {
+      "variant": "mutant01",
+      "score": 89.58,
+      "passed": true,
+      "groups": {
+        "calendar_timezone": {
+          "passed": 7,
+          "total": 12,
+          "points": 14.58
+        },
+        "money_currency": {
+          "passed": 12,
+          "total": 12,
+          "points": 30.0
+        },
+        "idempotency_concurrency": {
+          "passed": 8,
+          "total": 8,
+          "points": 25.0
+        },
+        "regression": {
+          "passed": 6,
+          "total": 6,
+          "points": 20.0
+        }
+      }
+    },
+    {
+      "variant": "mutant02",
+      "score": 85.0,
+      "passed": true,
+      "groups": {
+        "calendar_timezone": {
+          "passed": 12,
+          "total": 12,
+          "points": 25.0
+        },
+        "money_currency": {
+          "passed": 6,
+          "total": 12,
+          "points": 15.0
+        },
+        "idempotency_concurrency": {
+          "passed": 8,
+          "total": 8,
+          "points": 25.0
+        },
+        "regression": {
+          "passed": 6,
+          "total": 6,
+          "points": 20.0
+        }
+      }
+    },
+    {
+      "variant": "mutant03",
+      "score": 100.0,
+      "passed": true,
+      "groups": {
+        "calendar_timezone": {
+          "passed": 12,
+          "total": 12,
+          "points": 25.0
+        },
+        "money_currency": {
+          "passed": 12,
+          "total": 12,
+          "points": 30.0
+        },
+        "idempotency_concurrency": {
+          "passed": 8,
+          "total": 8,
+          "points": 25.0
+        },
+        "regression": {
+          "passed": 6,
+          "total": 6,
+          "points": 20.0
+        }
+      }
+    },
+    {
+      "variant": "mutant04",
+      "score": 100.0,
+      "passed": true,
+      "groups": {
+        "calendar_timezone": {
+          "passed": 12,
+          "total": 12,
+          "points": 25.0
+        },
+        "money_currency": {
+          "passed": 12,
+          "total": 12,
+          "points": 30.0
+        },
+        "idempotency_concurrency": {
+          "passed": 8,
+          "total": 8,
+          "points": 25.0
+        },
+        "regression": {
+          "passed": 6,
+          "total": 6,
+          "points": 20.0
+        }
+      }
+    },
+    {
+      "variant": "mutant05",
+      "score": 100.0,
+      "passed": true,
+      "groups": {
+        "calendar_timezone": {
+          "passed": 12,
+          "total": 12,
+          "points": 25.0
+        },
+        "money_currency": {
+          "passed": 12,
+          "total": 12,
+          "points": 30.0
+        },
+        "idempotency_concurrency": {
+          "passed": 8,
+          "total": 8,
+          "points": 25.0
+        },
+        "regression": {
+          "passed": 6,
+          "total": 6,
+          "points": 20.0
+        }
+      }
+    },
+    {
+      "variant": "mutant06",
+      "score": 95.83,
+      "passed": true,
+      "groups": {
+        "calendar_timezone": {
+          "passed": 10,
+          "total": 12,
+          "points": 20.83
+        },
+        "money_currency": {
+          "passed": 12,
+          "total": 12,
+          "points": 30.0
+        },
+        "idempotency_concurrency": {
+          "passed": 8,
+          "total": 8,
+          "points": 25.0
+        },
+        "regression": {
+          "passed": 6,
+          "total": 6,
+          "points": 20.0
+        }
+      }
+    },
+    {
+      "variant": "mutant07",
+      "score": 93.75,
+      "passed": true,
+      "groups": {
+        "calendar_timezone": {
+          "passed": 12,
+          "total": 12,
+          "points": 25.0
+        },
+        "money_currency": {
+          "passed": 12,
+          "total": 12,
+          "points": 30.0
+        },
+        "idempotency_concurrency": {
+          "passed": 6,
+          "total": 8,
+          "points": 18.75
+        },
+        "regression": {
+          "passed": 6,
+          "total": 6,
+          "points": 20.0
+        }
+      }
+    },
+    {
+      "variant": "mutant08",
+      "score": 100.0,
+      "passed": true,
+      "groups": {
+        "calendar_timezone": {
+          "passed": 12,
+          "total": 12,
+          "points": 25.0
+        },
+        "money_currency": {
+          "passed": 12,
+          "total": 12,
+          "points": 30.0
+        },
+        "idempotency_concurrency": {
+          "passed": 8,
+          "total": 8,
+          "points": 25.0
+        },
+        "regression": {
+          "passed": 6,
+          "total": 6,
+          "points": 20.0
+        }
+      }
+    },
+    {
+      "variant": "mutant09",
+      "score": 96.67,
+      "passed": true,
+      "groups": {
+        "calendar_timezone": {
+          "passed": 12,
+          "total": 12,
+          "points": 25.0
+        },
+        "money_currency": {
+          "passed": 12,
+          "total": 12,
+          "points": 30.0
+        },
+        "idempotency_concurrency": {
+          "passed": 8,
+          "total": 8,
+          "points": 25.0
+        },
+        "regression": {
+          "passed": 5,
+          "total": 6,
+          "points": 16.67
+        }
+      }
+    },
+    {
+      "variant": "mutant10",
+      "score": 96.88,
+      "passed": true,
+      "groups": {
+        "calendar_timezone": {
+          "passed": 12,
+          "total": 12,
+          "points": 25.0
+        },
+        "money_currency": {
+          "passed": 12,
+          "total": 12,
+          "points": 30.0
+        },
+        "idempotency_concurrency": {
+          "passed": 7,
+          "total": 8,
+          "points": 21.88
+        },
+        "regression": {
+          "passed": 6,
+          "total": 6,
+          "points": 20.0
+        }
+      }
+    }
+  ],
+  "all_rejected": false
+}

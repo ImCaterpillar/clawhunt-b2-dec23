@@ -1,0 +1,130 @@
+{
+  "mutations": [
+    {
+      "mutation": "late_payment_uses_arrival_only",
+      "replacements": 1,
+      "scenarios": [
+        {
+          "scenario": "basic.json",
+          "implementation_rc": 0,
+          "grader_rc": 0,
+          "caught": false
+        },
+        {
+          "scenario": "expired-late-payment.json",
+          "implementation_rc": 0,
+          "grader_rc": 1,
+          "caught": true
+        },
+        {
+          "scenario": "insufficient.json",
+          "implementation_rc": 0,
+          "grader_rc": 0,
+          "caught": false
+        }
+      ],
+      "caught_any": true
+    },
+    {
+      "mutation": "partial_recovery",
+      "replacements": 1,
+      "scenarios": [
+        {
+          "scenario": "basic.json",
+          "implementation_rc": 0,
+          "grader_rc": 0,
+          "caught": false
+        },
+        {
+          "scenario": "expired-late-payment.json",
+          "implementation_rc": 0,
+          "grader_rc": 0,
+          "caught": false
+        },
+        {
+          "scenario": "insufficient.json",
+          "implementation_rc": 0,
+          "grader_rc": 1,
+          "caught": true
+        }
+      ],
+      "caught_any": true
+    },
+    {
+      "mutation": "duplicate_correction",
+      "replacements": 1,
+      "scenarios": [
+        {
+          "scenario": "basic.json",
+          "implementation_rc": 0,
+          "grader_rc": 1,
+          "caught": true
+        },
+        {
+          "scenario": "expired-late-payment.json",
+          "implementation_rc": 0,
+          "grader_rc": 0,
+          "caught": false
+        },
+        {
+          "scenario": "insufficient.json",
+          "implementation_rc": 0,
+          "grader_rc": 1,
+          "caught": true
+        }
+      ],
+      "caught_any": true
+    },
+    {
+      "mutation": "terminal_event_double",
+      "replacements": 1,
+      "scenarios": [
+        {
+          "scenario": "basic.json",
+          "implementation_rc": 0,
+          "grader_rc": 1,
+          "caught": true
+        },
+        {
+          "scenario": "expired-late-payment.json",
+          "implementation_rc": 0,
+          "grader_rc": 1,
+          "caught": true
+        },
+        {
+          "scenario": "insufficient.json",
+          "implementation_rc": 0,
+          "grader_rc": 1,
+          "caught": true
+        }
+      ],
+      "caught_any": true
+    },
+    {
+      "mutation": "hardcoded_stock",
+      "replacements": 1,
+      "scenarios": [
+        {
+          "scenario": "basic.json",
+          "implementation_rc": 0,
+          "grader_rc": 0,
+          "caught": false
+        },
+        {
+          "scenario": "expired-late-payment.json",
+          "implementation_rc": 0,
+          "grader_rc": 0,
+          "caught": false
+        },
+        {
+          "scenario": "insufficient.json",
+          "implementation_rc": 0,
+          "grader_rc": 1,
+          "caught": true
+        }
+      ],
+      "caught_any": true
+    }
+  ],
+  "all_caught": true
+}

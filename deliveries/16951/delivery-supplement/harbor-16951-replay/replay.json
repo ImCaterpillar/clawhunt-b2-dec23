@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "records": [
+    {
+      "scenario": "basic.json",
+      "cold_build_1_sha256": "3c684371f0455fbc6f9d27defaa313bc2f5b7297f4abe34ec6faa9385fa9cb0e",
+      "cold_build_2_sha256": "3c684371f0455fbc6f9d27defaa313bc2f5b7297f4abe34ec6faa9385fa9cb0e",
+      "stable": true
+    },
+    {
+      "scenario": "expired-late-payment.json",
+      "cold_build_1_sha256": "d384aebfd76aa268bf9e885c1f3a44face6815f95f68f80331c9d94b53b980ef",
+      "cold_build_2_sha256": "d384aebfd76aa268bf9e885c1f3a44face6815f95f68f80331c9d94b53b980ef",
+      "stable": true
+    },
+    {
+      "scenario": "insufficient.json",
+      "cold_build_1_sha256": "63551ac5121924ba5a1874f8bbed7799d192be11c04c2158837f01ccc08cf725",
+      "cold_build_2_sha256": "63551ac5121924ba5a1874f8bbed7799d192be11c04c2158837f01ccc08cf725",
+      "stable": true
+    }
+  ],
+  "changed_seed_manual_queue": true
+}

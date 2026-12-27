@@ -1,0 +1,393 @@
+{
+  "suite": "reproduce",
+  "variant": "starter",
+  "score": 44.38,
+  "passed": false,
+  "assertions": 38,
+  "groups": {
+    "calendar_timezone": {
+      "passed": 4,
+      "total": 12,
+      "points": 8.33
+    },
+    "money_currency": {
+      "passed": 4,
+      "total": 12,
+      "points": 10.0
+    },
+    "idempotency_concurrency": {
+      "passed": 3,
+      "total": 8,
+      "points": 9.38
+    },
+    "regression": {
+      "passed": 5,
+      "total": 6,
+      "points": 16.67
+    }
+  },
+  "failed": [
+    "health_utc",
+    "health_offset",
+    "health_naive_rejected",
+    "jan31_feb28",
+    "leap_feb29",
+    "cross_year",
+    "now_returned_utc",
+    "anchor_preserved",
+    "refund_half",
+    "mixed_currency_rejected",
+    "half_up_tie1",
+    "negative_rejected",
+    "over100_rejected",
+    "half_up_tie3",
+    "currency_upper",
+    "line_rounding_sum",
+    "hundred_replays",
+    "two_events",
+    "event_sorted",
+    "race_mixed",
+    "race_single_transition",
+    "history_counts"
+  ]
+}
+{
+  "suite": "oracle",
+  "variant": "reference",
+  "score": 14.17,
+  "passed": false,
+  "assertions": 38,
+  "groups": {
+    "calendar_timezone": {
+      "passed": 2,
+      "total": 12,
+      "points": 4.17
+    },
+    "money_currency": {
+      "passed": 4,
+      "total": 12,
+      "points": 10.0
+    },
+    "idempotency_concurrency": {
+      "passed": 0,
+      "total": 8,
+      "points": 0.0
+    },
+    "regression": {
+      "passed": 0,
+      "total": 6,
+      "points": 0.0
+    }
+  },
+  "failed": [
+    "health_utc",
+    "health_offset",
+    "jan31_feb28",
+    "leap_feb29",
+    "restore_anchor",
+    "cross_year",
+    "two_month_jump",
+    "now_returned_utc",
+    "anchor_preserved",
+    "month_30_day",
+    "refund_100",
+    "refund_thirds",
+    "refund_half",
+    "half_up_tie1",
+    "half_up_tie2",
+    "half_up_tie3",
+    "currency_upper",
+    "line_rounding_sum",
+    "hundred_replays",
+    "two_events",
+    "event_sorted",
+    "race_mixed",
+    "race_refund",
+    "race_cancel",
+    "race_single_transition",
+    "webhook_no_events",
+    "plan_starter",
+    "plan_pro",
+    "plan_team",
+    "plan_enterprise",
+    "history_counts",
+    "history_seed"
+  ]
+}
+{
+  "suite": "mutants",
+  "mutants": [
+    {
+      "variant": "mutant01",
+      "score": 40.21,
+      "passed": false,
+      "groups": {
+        "calendar_timezone": {
+          "passed": 2,
+          "total": 12,
+          "points": 4.17
+        },
+        "money_currency": {
+          "passed": 4,
+          "total": 12,
+          "points": 10.0
+        },
+        "idempotency_concurrency": {
+          "passed": 3,
+          "total": 8,
+          "points": 9.38
+        },
+        "regression": {
+          "passed": 5,
+          "total": 6,
+          "points": 16.67
+        }
+      }
+    },
+    {
+      "variant": "mutant02",
+      "score": 39.38,
+      "passed": false,
+      "groups": {
+        "calendar_timezone": {
+          "passed": 4,
+          "total": 12,
+          "points": 8.33
+        },
+        "money_currency": {
+          "passed": 2,
+          "total": 12,
+          "points": 5.0
+        },
+        "idempotency_concurrency": {
+          "passed": 3,
+          "total": 8,
+          "points": 9.38
+        },
+        "regression": {
+          "passed": 5,
+          "total": 6,
+          "points": 16.67
+        }
+      }
+    },
+    {
+      "variant": "mutant03",
+      "score": 44.38,
+      "passed": false,
+      "groups": {
+        "calendar_timezone": {
+          "passed": 4,
+          "total": 12,
+          "points": 8.33
+        },
+        "money_currency": {
+          "passed": 4,
+          "total": 12,
+          "points": 10.0
+        },
+        "idempotency_concurrency": {
+          "passed": 3,
+          "total": 8,
+          "points": 9.38
+        },
+        "regression": {
+          "passed": 5,
+          "total": 6,
+          "points": 16.67
+        }
+      }
+    },
+    {
+      "variant": "mutant04",
+      "score": 46.88,
+      "passed": false,
+      "groups": {
+        "calendar_timezone": {
+          "passed": 4,
+          "total": 12,
+          "points": 8.33
+        },
+        "money_currency": {
+          "passed": 5,
+          "total": 12,
+          "points": 12.5
+        },
+        "idempotency_concurrency": {
+          "passed": 3,
+          "total": 8,
+          "points": 9.38
+        },
+        "regression": {
+          "passed": 5,
+          "total": 6,
+          "points": 16.67
+        }
+      }
+    },
+    {
+      "variant": "mutant05",
+      "score": 44.38,
+      "passed": false,
+      "groups": {
+        "calendar_timezone": {
+          "passed": 4,
+          "total": 12,
+          "points": 8.33
+        },
+        "money_currency": {
+          "passed": 4,
+          "total": 12,
+          "points": 10.0
+        },
+        "idempotency_concurrency": {
+          "passed": 3,
+          "total": 8,
+          "points": 9.38
+        },
+        "regression": {
+          "passed": 5,
+          "total": 6,
+          "points": 16.67
+        }
+      }
+    },
+    {
+      "variant": "mutant06",
+      "score": 44.38,
+      "passed": false,
+      "groups": {
+        "calendar_timezone": {
+          "passed": 4,
+          "total": 12,
+          "points": 8.33
+        },
+        "money_currency": {
+          "passed": 4,
+          "total": 12,
+          "points": 10.0
+        },
+        "idempotency_concurrency": {
+          "passed": 3,
+          "total": 8,
+          "points": 9.38
+        },
+        "regression": {
+          "passed": 5,
+          "total": 6,
+          "points": 16.67
+        }
+      }
+    },
+    {
+      "variant": "mutant07",
+      "score": 44.38,
+      "passed": false,
+      "groups": {
+        "calendar_timezone": {
+          "passed": 4,
+          "total": 12,
+          "points": 8.33
+        },
+        "money_currency": {
+          "passed": 4,
+          "total": 12,
+          "points": 10.0
+        },
+        "idempotency_concurrency": {
+          "passed": 3,
+          "total": 8,
+          "points": 9.38
+        },
+        "regression": {
+          "passed": 5,
+          "total": 6,
+          "points": 16.67
+        }
+      }
+    },
+    {
+      "variant": "mutant08",
+      "score": 44.38,
+      "passed": false,
+      "groups": {
+        "calendar_timezone": {
+          "passed": 4,
+          "total": 12,
+          "points": 8.33
+        },
+        "money_currency": {
+          "passed": 4,
+          "total": 12,
+          "points": 10.0
+        },
+        "idempotency_concurrency": {
+          "passed": 3,
+          "total": 8,
+          "points": 9.38
+        },
+        "regression": {
+          "passed": 5,
+          "total": 6,
+          "points": 16.67
+        }
+      }
+    },
+    {
+      "variant": "mutant09",
+      "score": 44.38,
+      "passed": false,
+      "groups": {
+        "calendar_timezone": {
+          "passed": 4,
+          "total": 12,
+          "points": 8.33
+        },
+        "money_currency": {
+          "passed": 4,
+          "total": 12,
+          "points": 10.0
+        },
+        "idempotency_concurrency": {
+          "passed": 3,
+          "total": 8,
+          "points": 9.38
+        },
+        "regression": {
+          "passed": 5,
+          "total": 6,
+          "points": 16.67
+        }
+      }
+    },
+    {
+      "variant": "mutant10",
+      "score": 41.25,
+      "passed": false,
+      "groups": {
+        "calendar_timezone": {
+          "passed": 4,
+          "total": 12,
+          "points": 8.33
+        },
+        "money_currency": {
+          "passed": 4,
+          "total": 12,
+          "points": 10.0
+        },
+        "idempotency_concurrency": {
+          "passed": 2,
+          "total": 8,
+          "points": 6.25
+        },
+        "regression": {
+          "passed": 5,
+          "total": 6,
+          "points": 16.67
+        }
+      }
+    }
+  ],
+  "all_rejected": true
+}
+reward=0

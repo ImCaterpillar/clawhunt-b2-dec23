@@ -1,0 +1,26 @@
+{
+  "mutation": "race_skip_state_guard",
+  "replacements": 1,
+  "scenarios": [
+    {
+      "scenario": "basic.json",
+      "implementation_rc": 0,
+      "grader_rc": 1,
+      "caught": true
+    },
+    {
+      "scenario": "expired-late-payment.json",
+      "implementation_rc": 0,
+      "grader_rc": 1,
+      "caught": true
+    },
+    {
+      "scenario": "insufficient.json",
+      "implementation_rc": 0,
+      "grader_rc": 1,
+      "caught": true
+    }
+  ],
+  "caught_any": true,
+  "caught_all": true
+}

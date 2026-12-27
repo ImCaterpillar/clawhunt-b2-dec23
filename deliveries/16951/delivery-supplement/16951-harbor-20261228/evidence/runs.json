@@ -1,0 +1,43 @@
+{
+  "task_id": 16951,
+  "generated_utc": "2026-12-27T17:36:28.069941+00:00",
+  "runs": [
+    {
+      "command": "python3 tools/check.py",
+      "started_utc": "2026-12-27T17:36:26.347753+00:00",
+      "ended_utc": "2026-12-27T17:36:26.706713+00:00",
+      "wait_seconds": 0.359,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "model_calls": 0,
+      "exit_code": 0,
+      "stdout_sha256": "3fdbfe0be07cd4ff95c4bdf1a98dd2e80d3acd43e7a7ae4f115cba92243c33ae",
+      "stderr": ""
+    },
+    {
+      "command": "python3 tools/replay.py",
+      "started_utc": "2026-12-27T17:36:26.708868+00:00",
+      "ended_utc": "2026-12-27T17:36:27.021151+00:00",
+      "wait_seconds": 0.312,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "model_calls": 0,
+      "exit_code": 0,
+      "stdout_sha256": "d4a1135e8e83ce334103e436ac5947689aeb784f8fd7f9efabaaf36e82f687ea",
+      "stderr": ""
+    },
+    {
+      "command": "python3 tools/mutate.py",
+      "started_utc": "2026-12-27T17:36:27.021185+00:00",
+      "ended_utc": "2026-12-27T17:36:28.069898+00:00",
+      "wait_seconds": 1.049,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "model_calls": 0,
+      "exit_code": 0,
+      "stdout_sha256": "25717aeb57ef39d91bc62cc23ec95334a26b61e92dc3e7d8816f94dfdddb320d",
+      "stderr": ""
+    }
+  ],
+  "note": "非模型步骤无模型调用，token=0。模型试做单列 evidence/trial.jsonl。"
+}

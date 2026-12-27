@@ -1,0 +1,26 @@
+Agent 'oracle' does not declare an options_model; leftover kwargs are ignored
+Skipping image OS validation for hb__f4abe8a91ad568844e6a459160b30c56: docker inspect returned 1
+Collecting main service artifacts
+Trial harbor16951-wrapper__YwCsgS6 failed: No reward file found at jobs/clawhunt-16951-wrapper-oracle2/harbor16951-wrapper__YwCsgS6/verifier/reward.txt or jobs/clawhunt-16951-wrapper-oracle2/harbor16951-wrapper__YwCsgS6/verifier/reward.json
+Skipping exception record because trial already has exception_info
+Traceback (most recent call last):
+  File "/root/hv/lib/python3.12/site-packages/harbor/trial/trial.py", line 617, in run
+    await self._run()
+  File "/root/hv/lib/python3.12/site-packages/harbor/trial/single_step.py", line 52, in _run
+    await self._run_verifier()
+  File "/root/hv/lib/python3.12/site-packages/harbor/trial/single_step.py", line 109, in _run_verifier
+    self.result.verifier_result = await self._run_shared_verifier(
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/hv/lib/python3.12/site-packages/harbor/trial/trial.py", line 1047, in _run_shared_verifier
+    return await self._verify_with_timeout(verifier, timeout_sec)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/hv/lib/python3.12/site-packages/harbor/trial/trial.py", line 1010, in _verify_with_timeout
+    return await wait_for_real_time(verifier.verify(), timeout=timeout_sec)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/hv/lib/python3.12/site-packages/harbor/trial/deadline.py", line 56, in wait_for_real_time
+    result = await aw
+             ^^^^^^^^
+  File "/root/hv/lib/python3.12/site-packages/harbor/verifier/verifier.py", line 304, in verify
+    raise RewardFileNotFoundError(
+harbor.verifier.verifier.RewardFileNotFoundError: No reward file found at jobs/clawhunt-16951-wrapper-oracle2/harbor16951-wrapper__YwCsgS6/verifier/reward.txt or jobs/clawhunt-16951-wrapper-oracle2/harbor16951-wrapper__YwCsgS6/verifier/reward.json
+Not retrying trial because an error is excluded by the retry policy
