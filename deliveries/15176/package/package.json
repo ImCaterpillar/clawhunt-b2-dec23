@@ -1,0 +1,1 @@
+{"name":"tide-race","private":true,"type":"commonjs","scripts":{"test":"node tests/rules.cjs","browser":"node tests/browser.cjs"}}

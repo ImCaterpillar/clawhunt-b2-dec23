@@ -1,0 +1,15 @@
+{
+  "schema": "15099-delivery-repair/v2",
+  "task_id": 15099,
+  "source_original": "clawhunt_jobs/15099-nightwatch",
+  "package_path": "/Users/caterpillar/Documents/01-工作办公/clawhunt/.local/15099-delivery-repair-v2/15099-nightwatch-repaired-v2.zip",
+  "sha256": "50084997b3502fce881c0b837dd9774e05a955f5b7fe36980406ccc843863a25",
+  "file_count": 34,
+  "platform_write": false,
+  "checks": {
+    "rules": "8/8 passed",
+    "browser": "Chrome 159 + Playwright 1.65.1 desktop/mobile passed",
+    "playthrough": "win/lost/restart lock passed"
+  },
+  "historical_evidence_preserved": true
+}

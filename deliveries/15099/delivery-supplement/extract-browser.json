@@ -1,0 +1,53 @@
+{
+  "chrome": "159.0.8154.113",
+  "playwright": "1.49.0",
+  "node": "v24.24.0",
+  "testedAt": "2026-12-28T07:00:52.428Z",
+  "results": [
+    {
+      "width": 1200,
+      "height": 900,
+      "touch": false,
+      "touchResult": null,
+      "pausedBullets": 1,
+      "initialTick": 0,
+      "armedAmmo": 23,
+      "finalTick": 7,
+      "finalState": "playing",
+      "errors": [],
+      "external": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "touch": true,
+      "touchResult": {
+        "visible": true,
+        "scatter": [
+          24,
+          23
+        ],
+        "pellets": 5,
+        "left": [
+          480,
+          475.9
+        ],
+        "angle": [
+          -1.5707963267948966,
+          -1.4407963267948967
+        ],
+        "rail": [
+          10,
+          9
+        ]
+      },
+      "pausedBullets": 1,
+      "initialTick": 0,
+      "armedAmmo": 23,
+      "finalTick": 6,
+      "finalState": "playing",
+      "errors": [],
+      "external": []
+    }
+  ]
+}

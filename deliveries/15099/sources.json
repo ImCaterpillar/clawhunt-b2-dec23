@@ -1,0 +1,31 @@
+{
+  "title": "夜哨基地 · Nightwatch Keep",
+  "taskId": 15099,
+  "createdFor": "ClawHunt #15099 B2 Phaser 俯视角射击 专家",
+  "origin": "本次原创设计与实现；未复制另一道题的游戏素材、关卡、文本或截图。",
+  "codeAuthoring": "Codex 辅助编写 HTML、CSS、原生 JavaScript 与 Phaser 场景；规则、数据、视觉、测试和文档均随本包留痕。",
+  "artAndAudio": "全部画面由 Phaser Graphics 和 CSS 实时绘制；提示音由 Web Audio 振荡器即时合成，无录音、第三方贴图、模型或字体文件。",
+  "thirdParty": [
+    {
+      "name": "Phaser",
+      "version": "3.90.0",
+      "file": "vendor/phaser-3.90.0.min.js",
+      "sha256": "e92ddef111ba42e92d316979c732311757093688ea1810591cb7aa2858eba7a7",
+      "license": "MIT",
+      "licenseFile": "vendor/LICENSE.md",
+      "source": "https://registry.npmjs.org/phaser/-/phaser-3.90.0.tgz"
+    }
+  ],
+  "testDependencies": {
+    "browser": "Chrome 159.0.8154.113（本机，未随包分发）",
+    "playwright": "1.65.1（仅测试环境，未放入参考运行包；使用者需自行安装）",
+    "node": "24.24.0"
+  },
+  "rights": {
+    "grant": "交付方在自身有权范围内，将本包原创规则、代码、画面、文档和验证材料授权客户及指定评测方用于运行、复制、改编、AI 模型训练与评测。",
+    "thirdPartyHandling": "Phaser 保留原 MIT 文件与版权声明；不得移除许可证。",
+    "dataCompliance": "不含真实生产数据、个人数据、有效凭证、客户系统信息或无权对外交付的第三方内容。"
+  },
+  "aiDisclosure": "AI 辅助完成设计与编程；本包不声称有真人试玩、盲测、外部专家评审或真人生产数据。浏览器及 Node 结果来自本次实际复验命令，原始数值保存在 evidence/。",
+  "changeRecord": "新作含自定义三武器、周期补给、四座炮塔扣分上线、四波节奏、三阶段 Boss、固定步长规则、无外部素材的 Phaser Canvas 绘制、双视口浏览器测试和 100 分试玩 rubric。"
+}

@@ -1,0 +1,98 @@
+{
+  "id": 2,
+  "name": "沉钟矿层",
+  "phase": 1.57,
+  "kg": 90,
+  "pads": [
+    {
+      "id": 0,
+      "x": 15,
+      "w": 125,
+      "y": 383,
+      "kind": "dock",
+      "check": false,
+      "seal": false
+    },
+    {
+      "id": 1,
+      "x": 179,
+      "w": 118,
+      "y": -54,
+      "kind": "float",
+      "check": false,
+      "seal": true
+    },
+    {
+      "id": 2,
+      "x": 345,
+      "w": 112,
+      "y": 391,
+      "kind": "dock",
+      "check": true,
+      "seal": false
+    },
+    {
+      "id": 3,
+      "x": 507,
+      "w": 100,
+      "y": 283,
+      "kind": "thin",
+      "check": false,
+      "seal": true
+    },
+    {
+      "id": 4,
+      "x": 665,
+      "w": 96,
+      "y": 370,
+      "kind": "spring",
+      "check": false,
+      "seal": false
+    },
+    {
+      "id": 5,
+      "x": 822,
+      "w": 100,
+      "y": 206,
+      "kind": "dock",
+      "check": true,
+      "seal": false
+    },
+    {
+      "id": 6,
+      "x": 974,
+      "w": 112,
+      "y": -52,
+      "kind": "float",
+      "check": false,
+      "seal": true
+    },
+    {
+      "id": 7,
+      "x": 1132,
+      "w": 136,
+      "y": 386,
+      "kind": "dock",
+      "check": false,
+      "seal": false
+    },
+    {
+      "id": 8,
+      "x": 142,
+      "w": 182,
+      "y": 574,
+      "kind": "shelf",
+      "check": false,
+      "seal": false
+    },
+    {
+      "id": 9,
+      "x": 450,
+      "w": 170,
+      "y": 498,
+      "kind": "shelf",
+      "check": false,
+      "seal": false
+    }
+  ]
+}

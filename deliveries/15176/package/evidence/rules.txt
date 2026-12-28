@@ -1,0 +1,1 @@
+PASS idle loss, freeze, retry, energy, stamina, action lock, tide loss, split recovery, 18 obstacles, finish, reset [ 9500, 8760, 8120 ]

@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<link rel="icon" href="data:,">
+<title>深井浮台 · TIDE SHAFT</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100svh;display:grid;place-items:center;background:#04161f;color:#c0e2d8;font:15px system-ui,sans-serif}main{width:min(1280px,98vw,calc((100svh - 90px)*1.778))}canvas{display:block;width:100%;height:auto;border-radius:12px;box-shadow:0 0 80px #123b42;touch-action:none}nav{display:flex;gap:6px;align-items:center;padding:12px 0 0;flex-wrap:wrap}button{border:1px solid #36565e;border-radius:7px;font:inherit;font-weight:600;background:#12313d;color:#c0e2d8;padding:.65em .95em;touch-action:none;user-select:none;-webkit-user-select:none}button:active,button.active{background:#ffca64;color:#142930}#go{background:#ffbc4f;color:#16252d}span{flex:1;text-align:center} @media(max-width:910px){span{display:none}nav{justify-content:space-between}button{padding:9px;font-size:13px}main{width:98vw}}@media(max-width:450px){nav{gap:4px}button{padding:8px 6px;font-size:12px}}
+</style>
+<main>
+<canvas width="1280" height="720" aria-label="深井浮台，集齐三枚矿灯印章后到右侧旗门。方向键移动，空格跳跃，S 加空格下穿。"></canvas>
+<nav>
+<button data-key="ArrowLeft">◀ 左</button><button data-key="ArrowRight">右 ▶</button><button data-key="KeyS">S 下穿</button><button data-key="Space">空格 跳跃</button>
+<span>集齐 3 枚印章，抵达右侧旗门</span>
+<button id="sound">声效关</button><button id="pause">暂停</button><button id="reset">重开</button><button id="go" hidden>下一关</button>
+</nav>
+</main>
+<script type="module" src="./src/main.js"></script>
+</html>

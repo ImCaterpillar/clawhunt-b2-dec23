@@ -1,0 +1,222 @@
+{
+  "pass_score": 85,
+  "functional_min": 48,
+  "criteria": [
+    {
+      "id": "V01",
+      "kind": "visual",
+      "points": 2,
+      "answer": "yes"
+    },
+    {
+      "id": "V02",
+      "kind": "visual",
+      "points": 2,
+      "answer": "yes"
+    },
+    {
+      "id": "V03",
+      "kind": "visual",
+      "points": 2,
+      "answer": "yes"
+    },
+    {
+      "id": "V04",
+      "kind": "visual",
+      "points": 2,
+      "answer": "yes"
+    },
+    {
+      "id": "V05",
+      "kind": "visual",
+      "points": 2,
+      "answer": "yes"
+    },
+    {
+      "id": "V06",
+      "kind": "visual",
+      "points": 2,
+      "answer": "yes"
+    },
+    {
+      "id": "V07",
+      "kind": "visual",
+      "points": 2,
+      "answer": "yes"
+    },
+    {
+      "id": "V08",
+      "kind": "visual",
+      "points": 2,
+      "answer": "yes"
+    },
+    {
+      "id": "V09",
+      "kind": "visual",
+      "points": 2,
+      "answer": "yes"
+    },
+    {
+      "id": "V10",
+      "kind": "visual",
+      "points": 2,
+      "answer": "yes"
+    },
+    {
+      "id": "F01",
+      "kind": "functional",
+      "points": 4,
+      "answer": "yes"
+    },
+    {
+      "id": "F02",
+      "kind": "functional",
+      "points": 4,
+      "answer": "yes"
+    },
+    {
+      "id": "F03",
+      "kind": "functional",
+      "points": 4,
+      "answer": "yes"
+    },
+    {
+      "id": "F04",
+      "kind": "functional",
+      "points": 4,
+      "answer": "yes"
+    },
+    {
+      "id": "F05",
+      "kind": "functional",
+      "points": 4,
+      "answer": "yes"
+    },
+    {
+      "id": "F06",
+      "kind": "functional",
+      "points": 4,
+      "answer": "yes"
+    },
+    {
+      "id": "F07",
+      "kind": "functional",
+      "points": 4,
+      "answer": "yes"
+    },
+    {
+      "id": "F08",
+      "kind": "functional",
+      "points": 4,
+      "answer": "yes"
+    },
+    {
+      "id": "F09",
+      "kind": "functional",
+      "points": 4,
+      "answer": "yes"
+    },
+    {
+      "id": "F10",
+      "kind": "functional",
+      "points": 4,
+      "answer": "yes"
+    },
+    {
+      "id": "F11",
+      "kind": "functional",
+      "points": 4,
+      "answer": "yes"
+    },
+    {
+      "id": "F12",
+      "kind": "functional",
+      "points": 4,
+      "answer": "yes"
+    },
+    {
+      "id": "F13",
+      "kind": "functional",
+      "points": 4,
+      "answer": "yes"
+    },
+    {
+      "id": "F14",
+      "kind": "functional",
+      "points": 4,
+      "answer": "yes"
+    },
+    {
+      "id": "F15",
+      "kind": "functional",
+      "points": 4,
+      "answer": "yes"
+    },
+    {
+      "id": "Q01",
+      "kind": "quantitative",
+      "points": 2,
+      "answer": "yes"
+    },
+    {
+      "id": "Q02",
+      "kind": "quantitative",
+      "points": 2,
+      "answer": "yes"
+    },
+    {
+      "id": "Q03",
+      "kind": "quantitative",
+      "points": 2,
+      "answer": "yes"
+    },
+    {
+      "id": "Q04",
+      "kind": "quantitative",
+      "points": 2,
+      "answer": "yes"
+    },
+    {
+      "id": "Q05",
+      "kind": "quantitative",
+      "points": 2,
+      "answer": "yes"
+    },
+    {
+      "id": "Q06",
+      "kind": "quantitative",
+      "points": 2,
+      "answer": "yes"
+    },
+    {
+      "id": "Q07",
+      "kind": "quantitative",
+      "points": 2,
+      "answer": "yes"
+    },
+    {
+      "id": "Q08",
+      "kind": "quantitative",
+      "points": 2,
+      "answer": "yes"
+    },
+    {
+      "id": "Q09",
+      "kind": "quantitative",
+      "points": 2,
+      "answer": "yes"
+    },
+    {
+      "id": "Q10",
+      "kind": "quantitative",
+      "points": 2,
+      "answer": "yes"
+    }
+  ],
+  "mutations": [
+    "oxygen_off",
+    "draft_fixed",
+    "seal_gate_off",
+    "gravity_1800"
+  ]
+}

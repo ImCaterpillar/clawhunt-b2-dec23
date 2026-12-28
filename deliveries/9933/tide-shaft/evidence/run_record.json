@@ -1,0 +1,1 @@
+{"date":"2026-12-28","node":"20.18.1","chrome":"159.0.8154.113","checks":{"static":"passed","rules":"13 passed","replay":{"steps":7200,"max_deviation":0},"browser":{"desktop":"passed","mobile":"passed","page_errors":0,"external_requests":0}},"scope":"local-only"}

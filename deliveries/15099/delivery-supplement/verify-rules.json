@@ -1,0 +1,125 @@
+{
+  "node": "v24.24.0",
+  "passed": [
+    "edgeCasesAndTerminalLock",
+    "bossDamageAndPatterns",
+    "weaponsAndCooldown",
+    "movementAndAim",
+    "pickupAndTurret",
+    "turretsFireAndSupplySpawns",
+    "wavesBossAndOutcomes",
+    "fixedReplayAndDeterminism"
+  ],
+  "result": {
+    "edgeCasesAndTerminalLock": {
+      "fourTurrets": {
+        "kills": 1,
+        "score": 1000,
+        "state": "won",
+        "remaining": 3
+      },
+      "normalKill": 1,
+      "health": [
+        75,
+        72
+      ],
+      "railHealth": [
+        56,
+        73.92
+      ],
+      "lossLocked": "lost"
+    },
+    "bossDamageAndPatterns": {
+      "shots": [
+        7,
+        9,
+        11
+      ],
+      "intervals": [
+        47,
+        40,
+        33
+      ],
+      "damage": [
+        8,
+        14
+      ]
+    },
+    "weaponsAndCooldown": {
+      "fired": 3
+    },
+    "movementAndAim": {
+      "x": 34,
+      "y": 566,
+      "angle": -0.6848212459426003
+    },
+    "pickupAndTurret": {
+      "score": 80,
+      "charges": 14
+    },
+    "turretsFireAndSupplySpawns": {
+      "pickups": [
+        "ammo"
+      ],
+      "enemyHp": 74
+    },
+    "wavesBossAndOutcomes": {
+      "counts": [
+        5,
+        7,
+        8
+      ],
+      "spawnTicks": [
+        [
+          0,
+          22,
+          44,
+          66,
+          88
+        ],
+        [
+          310,
+          329,
+          348,
+          367,
+          386,
+          405,
+          424
+        ],
+        [
+          700,
+          717,
+          734,
+          751,
+          768,
+          785,
+          802,
+          819
+        ]
+      ],
+      "cleared": [
+        1,
+        2,
+        3
+      ],
+      "phaseHistory": [
+        1,
+        2,
+        3
+      ],
+      "won": "won",
+      "lost": "lost"
+    },
+    "fixedReplayAndDeterminism": {
+      "tick": 1220,
+      "state": "won",
+      "score": 2200,
+      "kills": 16,
+      "eventCount": 370,
+      "activations": 5,
+      "bought": 3,
+      "collected": 6,
+      "finalWave": 4
+    }
+  }
+}

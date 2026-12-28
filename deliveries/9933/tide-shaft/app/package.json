@@ -1,0 +1,1 @@
+{"name":"tide-shaft","version":"1.0.0","private":true,"type":"module","engines":{"node":">=20.18.1"},"scripts":{"replay":"node src/replay.js --seed 20261226 --steps 7200"},"devDependencies":{"playwright":"1.49.0"}}

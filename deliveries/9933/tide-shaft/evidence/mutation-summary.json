@@ -1,0 +1,10 @@
+{
+  "status": "planned_not_executed",
+  "mutations": [
+    "oxygen_off",
+    "draft_fixed",
+    "seal_gate_off",
+    "gravity_1800"
+  ],
+  "note": "rubric defines these negative cases; no mutation runner was claimed in this local audit"
+}

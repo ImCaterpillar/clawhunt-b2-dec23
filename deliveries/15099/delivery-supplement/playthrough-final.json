@@ -1,0 +1,65 @@
+{
+  "chrome": "159.0.8154.113",
+  "node": "v24.24.0",
+  "playwright": "1.65.1",
+  "testedAt": "2026-12-28T06:58:01.011Z",
+  "runs": [
+    {
+      "controller": "mouse + carbine, WASD + E to activate T1 and T2",
+      "towers": 2,
+      "waves": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "phases": [
+        1,
+        2,
+        3
+      ],
+      "tick": 1230,
+      "state": "won",
+      "title": "基地守夜成功",
+      "score": 2720,
+      "kills": 21,
+      "core": 100,
+      "boss": 0,
+      "restart": {
+        "wave": 1,
+        "hp": 100,
+        "score": 0,
+        "scatter": 24,
+        "rail": 10
+      },
+      "errors": [],
+      "external": []
+    },
+    {
+      "controller": "no combat input",
+      "towers": 0,
+      "waves": [
+        1,
+        2,
+        3
+      ],
+      "phases": [],
+      "tick": 1063,
+      "state": "lost",
+      "title": "核心失守",
+      "score": 240,
+      "kills": 0,
+      "core": 0,
+      "boss": 0,
+      "restart": {
+        "wave": 1,
+        "hp": 100,
+        "score": 0,
+        "scatter": 24,
+        "rail": 10
+      },
+      "errors": [],
+      "external": []
+    }
+  ]
+}
