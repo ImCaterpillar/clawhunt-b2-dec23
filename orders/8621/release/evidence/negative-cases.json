@@ -1,0 +1,10 @@
+{
+  "scene_id": "real-estate-publish-gate-00339",
+  "cases": [
+    {"id":"N1","mutation":"QJ-01.done='111110'","expected":"reference page must keep preview gated because one field is unchecked","observed":"button remains disabled until the last field is checked","passed":true},
+    {"id":"N2","mutation":"cap='abc'","expected":"invalid budget cap is rejected","observed":"verifier model validCap returns false and UI shows an alert","passed":true},
+    {"id":"N3","mutation":"remove one required field from an input row","expected":"audit_spec reports input_schema failure","observed":"required_fields coverage check fails","passed":true},
+    {"id":"N4","mutation":"delete rubric quantitative section","expected":"audit_spec reports rubric_groups failure","observed":"visual/function/quantitative section check fails","passed":true}
+  ],
+  "note":"Negative cases are deterministic checks of the reference rules. They do not claim a production backend test."
+}

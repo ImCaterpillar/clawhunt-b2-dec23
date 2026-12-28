@@ -1,0 +1,84 @@
+{
+  "version": "release-v1",
+  "url": "http://127.0.0.1:4173/",
+  "viewport_tests": [
+    "1440x900",
+    "390x844"
+  ],
+  "checks": [
+    {
+      "name": "title",
+      "passed": true,
+      "detail": "栖居房产 · 上架前核对"
+    },
+    {
+      "name": "default_count",
+      "passed": true,
+      "detail": "8"
+    },
+    {
+      "name": "default_ready_metric",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "name": "search_id",
+      "passed": true,
+      "detail": "1"
+    },
+    {
+      "name": "district_filter",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "name": "budget_filter",
+      "passed": true,
+      "detail": "4"
+    },
+    {
+      "name": "area_sort",
+      "passed": true,
+      "detail": "青棠湾 · 3 室 · 120 ㎡ · 东南向"
+    },
+    {
+      "name": "ready_filter",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "name": "review_open",
+      "passed": true,
+      "detail": "67%"
+    },
+    {
+      "name": "check_toggle",
+      "passed": true,
+      "detail": "100%"
+    },
+    {
+      "name": "public_preview_open",
+      "passed": true,
+      "detail": "visible"
+    },
+    {
+      "name": "public_preview_hides_internal",
+      "passed": true,
+      "detail": "苇岸小筑\n240.00 万\n\n青棠湾 · 80 ㎡ · 2 室 · 南向 · 中层\n\n从餐厅可直接走到阳台，两个卧室都朝向内院。\n\n建筑示意图 · 客厅连着南侧阳台\n关闭预览"
+    },
+    {
+      "name": "handoff_notice",
+      "passed": true,
+      "detail": "请选中下方摘要手动复制"
+    },
+    {
+      "name": "mobile_no_horizontal_scroll",
+      "passed": true,
+      "detail": "390"
+    }
+  ],
+  "passed": true,
+  "tested_at": "2026-12-28T09:39:17Z",
+  "browser_engine": "Playwright Chromium headless shell 131.0.6778.33, Playwright 1.49.0",
+  "independent_notes": "另有独立 QA 在 Chrome 159.0.8154.113 做了多视口与 94 项筛选断言，回执不在本文件中。"
+}

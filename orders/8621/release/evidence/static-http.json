@@ -1,0 +1,31 @@
+{
+  "base_url": "http://127.0.0.1:4173",
+  "checks": [
+    {
+      "name": "http_200",
+      "passed": true,
+      "detail": "200"
+    },
+    {
+      "name": "title",
+      "passed": true,
+      "detail": "栖居房产"
+    },
+    {
+      "name": "root",
+      "passed": true,
+      "detail": "#root"
+    },
+    {
+      "name": "asset:./assets/index-B7rOSroC.js",
+      "passed": true,
+      "detail": "200 155671 bytes"
+    },
+    {
+      "name": "asset:./assets/index-C917XJHE.css",
+      "passed": true,
+      "detail": "200 8650 bytes"
+    }
+  ],
+  "passed": true
+}

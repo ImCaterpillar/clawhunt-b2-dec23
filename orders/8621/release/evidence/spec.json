@@ -1,0 +1,43 @@
+{
+  "order": 8621,
+  "scene_id": "real-estate-publish-gate-00339",
+  "checks": [
+    {
+      "name": "required_files",
+      "passed": true,
+      "detail": "all present"
+    },
+    {
+      "name": "scene_id",
+      "passed": true,
+      "detail": "real-estate-publish-gate-00339"
+    },
+    {
+      "name": "input_rows",
+      "passed": true,
+      "detail": "8 rows"
+    },
+    {
+      "name": "input_schema",
+      "passed": true,
+      "detail": "all rows contain six checks"
+    },
+    {
+      "name": "rubric_groups",
+      "passed": true,
+      "detail": "visual/function/quantitative"
+    },
+    {
+      "name": "auth_scope",
+      "passed": true,
+      "detail": "training/evaluation/adaptation declared"
+    },
+    {
+      "name": "privacy_scan",
+      "passed": true,
+      "detail": "no credentials or contact patterns"
+    }
+  ],
+  "passed": true,
+  "sha256": "4df84d5dadf4a834522dd44a35f101387f2becbb0672d58090369ee5ee95a3d4"
+}

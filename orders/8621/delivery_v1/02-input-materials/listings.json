@@ -1,0 +1,179 @@
+{
+  "scene_id": "real-estate-publish-gate-00339",
+  "generated": true,
+  "notice": "Synthetic training/evaluation fixture. No real listing or personal data.",
+  "listings": [
+    {
+      "id": "MG-2401",
+      "title": "河畔里·两居朝南草稿",
+      "mode": "sale",
+      "modeLabel": "出售",
+      "district": "澄湾片区",
+      "area": 86,
+      "rooms": "2室2厅",
+      "price": 238,
+      "priceUnit": "万元",
+      "floor": "中楼层 / 18层",
+      "orientation": "南向",
+      "description": "采光稳定，客餐厅相连，适合首次置业家庭。",
+      "qualityScore": 100,
+      "weekListed": true,
+      "checks": {
+        "title": true,
+        "mode": true,
+        "area": true,
+        "location": true,
+        "media": true,
+        "summary": true
+      },
+      "issues": [],
+      "accent": "#f0b27b"
+    },
+    {
+      "id": "MG-2402",
+      "title": "松涛公馆·三居家庭稿",
+      "mode": "sale",
+      "modeLabel": "出售",
+      "district": "松涛东岸",
+      "area": 112,
+      "rooms": "3室2厅",
+      "price": 328,
+      "priceUnit": "万元",
+      "floor": "低楼层 / 11层",
+      "orientation": "东南向",
+      "description": "三房动静分区，带独立储物间，适合长期居住。",
+      "qualityScore": 83,
+      "weekListed": true,
+      "checks": {
+        "title": true,
+        "mode": true,
+        "area": true,
+        "location": true,
+        "media": false,
+        "summary": false
+      },
+      "issues": [
+        "缺少客厅主图说明",
+        "卖点摘要待顾问确认"
+      ],
+      "accent": "#d6a54b"
+    },
+    {
+      "id": "MG-2403",
+      "title": "云杉里·一居出租稿",
+      "mode": "rent",
+      "modeLabel": "出租",
+      "district": "云杉北街",
+      "area": 48,
+      "rooms": "1室1厅",
+      "price": 4200,
+      "priceUnit": "元/月",
+      "floor": "高楼层 / 26层",
+      "orientation": "西向",
+      "description": "紧凑一居，收纳完整，适合单人或两人短住。",
+      "qualityScore": 67,
+      "weekListed": false,
+      "checks": {
+        "title": true,
+        "mode": true,
+        "area": false,
+        "location": true,
+        "media": false,
+        "summary": false
+      },
+      "issues": [
+        "面积单位还未统一",
+        "缺少客厅主图说明",
+        "卖点摘要待顾问确认"
+      ],
+      "accent": "#7ea4a4"
+    },
+    {
+      "id": "MG-2404",
+      "title": "栖霞院·四居改善稿",
+      "mode": "sale",
+      "modeLabel": "出售",
+      "district": "栖霞南路",
+      "area": 146,
+      "rooms": "4室2厅",
+      "price": 568,
+      "priceUnit": "万元",
+      "floor": "中楼层 / 20层",
+      "orientation": "南北向",
+      "description": "四房带入户花园，客厅面宽适合多人家庭。",
+      "qualityScore": 100,
+      "weekListed": true,
+      "checks": {
+        "title": true,
+        "mode": true,
+        "area": true,
+        "location": true,
+        "media": true,
+        "summary": true
+      },
+      "issues": [],
+      "accent": "#b588c8"
+    },
+    {
+      "id": "MG-2405",
+      "title": "橡树湾·两居租赁稿",
+      "mode": "rent",
+      "modeLabel": "出租",
+      "district": "橡树湾西区",
+      "area": 72,
+      "rooms": "2室1厅",
+      "price": 5600,
+      "priceUnit": "元/月",
+      "floor": "中楼层 / 15层",
+      "orientation": "北向",
+      "description": "两居带阳台，靠近社区商业，通勤生活都方便。",
+      "qualityScore": 83,
+      "weekListed": false,
+      "checks": {
+        "title": true,
+        "mode": true,
+        "area": true,
+        "location": false,
+        "media": true,
+        "summary": false
+      },
+      "issues": [
+        "位置描述待补充地标",
+        "卖点摘要待顾问确认"
+      ],
+      "accent": "#8da9d6"
+    },
+    {
+      "id": "MG-2406",
+      "title": "晴川里·小三居备选稿",
+      "mode": "sale",
+      "modeLabel": "出售",
+      "district": "晴川南岸",
+      "area": 98,
+      "rooms": "3室1厅",
+      "price": 286,
+      "priceUnit": "万元",
+      "floor": "高楼层 / 24层",
+      "orientation": "东向",
+      "description": "小三居功能紧凑，书房可改为儿童房或工作间。",
+      "qualityScore": 50,
+      "weekListed": false,
+      "checks": {
+        "title": true,
+        "mode": false,
+        "area": false,
+        "location": false,
+        "media": false,
+        "summary": false
+      },
+      "issues": [
+        "租售方式待确认",
+        "面积单位还未统一",
+        "位置描述待补充地标",
+        "缺少客厅主图说明",
+        "卖点摘要待顾问确认"
+      ],
+      "accent": "#c87968"
+    }
+  ]
+}

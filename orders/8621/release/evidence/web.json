@@ -1,0 +1,45 @@
+{
+  "checks": [
+    {
+      "name": "filters",
+      "passed": true,
+      "detail": "FilterBar"
+    },
+    {
+      "name": "area",
+      "passed": true,
+      "detail": "面积"
+    },
+    {
+      "name": "budget",
+      "passed": true,
+      "detail": "总价上限"
+    },
+    {
+      "name": "sort",
+      "passed": true,
+      "detail": "排序"
+    },
+    {
+      "name": "preview",
+      "passed": true,
+      "detail": "公开预览"
+    },
+    {
+      "name": "handoff",
+      "passed": true,
+      "detail": "交接摘要"
+    },
+    {
+      "name": "responsive",
+      "passed": true,
+      "detail": "@media"
+    },
+    {
+      "name": "scene",
+      "passed": true,
+      "detail": "real-estate-publish-gate-00339"
+    }
+  ],
+  "passed": true
+}

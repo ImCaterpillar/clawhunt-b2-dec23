@@ -1,0 +1,38 @@
+scene_id: real-estate-publish-gate-00339
+binary_rule: Each criterion is pass or fail. No partial credit.
+visual:
+  - id: V1
+    criterion: "At 1440x900, brand, counts, filter bar, cards, and review panel are visible without overlap."
+    pass_if: "All five regions are visible and primary text is not clipped."
+  - id: V2
+    criterion: "At 390x844 and 320x844, filtering and opening a card remain usable without horizontal scroll."
+    pass_if: "document.documentElement.scrollWidth <= window.innerWidth and controls remain reachable."
+  - id: V3
+    criterion: "Ready and incomplete states have text labels and a progress rail."
+    pass_if: "The state is distinguishable without relying on color alone."
+function:
+  - id: F1
+    criterion: "Filter by name or id, district, beds and total price cap."
+    pass_if: "QJ-07 search returns one, 青棠湾 returns three, and cap 250 returns four."
+  - id: F2
+    criterion: "Sort by total price, area and missing-field count."
+    pass_if: "The selected order changes and ties remain stable by id."
+  - id: F3
+    criterion: "Six checks gate the public preview and update missing fields."
+    pass_if: "QJ-01 starts at 67%, two checks raise it to 100%, and unchecking one disables preview."
+  - id: F4
+    criterion: "Public preview excludes internal id, note and QA status."
+    pass_if: "Preview contains client-facing fields only and has a close action."
+  - id: F5
+    criterion: "Handoff summary contains name, completeness and missing fields with clipboard fallback."
+    pass_if: "Clicking the button gives a status message and selectable textarea if clipboard is blocked."
+quantitative:
+  - id: Q1
+    criterion: "Input set has eight rows and three ready rows."
+    pass_if: "Default counts are all=8, incomplete=5, ready=3."
+  - id: Q2
+    criterion: "Total price is area multiplied by unit price and shown in ten-thousands."
+    pass_if: "QJ-01 computes 80*30000=2,400,000 yuan and displays 240.00 万."
+  - id: Q3
+    criterion: "Each completeness score uses six fields."
+    pass_if: "Scores are the rounded count of '1' in done divided by six."

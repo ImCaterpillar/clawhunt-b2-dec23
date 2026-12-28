@@ -1,0 +1,12 @@
+Third-party packages used by the reference app
+
+react 18.3.1              MIT License, Copyright Meta Platforms, Inc.
+react-dom 18.3.1          MIT License, Copyright Meta Platforms, Inc.
+scheduler 0.23.2          MIT License, Copyright Meta Platforms, Inc.
+typescript 5.7.2          Apache-2.0 License, Copyright Microsoft Corporation.
+vite 6.0.7                MIT License, Copyright Evan Wallace and Vite contributors.
+@types/react 18.3.18      MIT License, DefinitelyTyped contributors.
+@types/react-dom 18.3.5  MIT License, DefinitelyTyped contributors.
+esbuild 0.24.2            MIT License, Evan Wallace.
+
+The source and static build do not embed third-party image, font, map or CDN content.

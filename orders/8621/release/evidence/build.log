@@ -1,0 +1,6 @@
+2026-12-28 local Mac build
+Node v20.18.1
+npm 10.8.2
+npm ci --no-audit --no-fund: passed
+npm run build: passed
+Vite 6.0.7 output: dist/index.html, dist/assets/index-B7rOSroC.js, dist/assets/index-C917XJHE.css

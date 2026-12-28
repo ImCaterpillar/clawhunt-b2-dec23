@@ -1,0 +1,13 @@
+services:
+  qiju:
+    build:
+      context: .
+    ports:
+      - "127.0.0.1:${QIJU_PORT:-8080}:8080"
+    read_only: true
+    cap_drop: [ALL]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8080/', timeout=1)"]
+      interval: 3s
+      timeout: 2s
+      retries: 10
