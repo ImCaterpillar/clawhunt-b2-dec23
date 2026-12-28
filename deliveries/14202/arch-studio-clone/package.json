@@ -1,0 +1,1 @@
+{"name":"arch-studio-concrete-clone","version":"1.0.0","private":true,"scripts":{"verify":"python3 verifier/check_spec.py --root . --out evidence/spec.json && python3 verifier/check_negative.py --root . --out evidence/negative.json"},"license":"MIT"}

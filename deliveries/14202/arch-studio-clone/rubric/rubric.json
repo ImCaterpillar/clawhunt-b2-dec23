@@ -1,0 +1,9 @@
+{
+  "fingerprint":"arch-studio-concrete-v1",
+  "groups": {
+    "visual": ["desktop_reference_dimensions","mobile_reference_dimensions","ink_color","accent_color","display_size","mobile_display_size","grid_columns","grid_gap","hero_title_position","works_rule","card_ratio","card_border","drawer_image","footer_rule","no_external_fonts","no_external_images","no_layout_shift","focus_outline"],
+    "functional": ["all_filter","residential_filter","cultural_filter","filter_aria_pressed","card_keyboard_open","drawer_open","drawer_esc_close","drawer_backdrop_close","focus_return","mobile_menu_open","mobile_menu_esc_close","mobile_menu_focus"],
+    "quantitative": ["desktop_width","desktop_height","mobile_width","mobile_height","reference_pixel_match","resource_count","resource_same_origin","console_free"]
+  },
+  "thresholds":{"reference_mismatch_ratio":0.0,"resource_external_count":0,"console_error_count":0,"grid_gap_px":24}
+}

@@ -1,0 +1,30 @@
+{
+  "http_200": true,
+  "resource_checks": [
+    {
+      "ref": "styles/tokens.css",
+      "pass": true,
+      "bytes": 507
+    },
+    {
+      "ref": "styles/layout.css",
+      "pass": true,
+      "bytes": 6462
+    },
+    {
+      "ref": "styles/components.css",
+      "pass": true,
+      "bytes": 212
+    },
+    {
+      "ref": "js/app.js",
+      "pass": true,
+      "bytes": 4187
+    }
+  ],
+  "has_filter": true,
+  "has_drawer": true,
+  "has_mobile_menu": true,
+  "no_external": true,
+  "pass": true
+}

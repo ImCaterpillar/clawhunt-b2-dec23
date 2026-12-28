@@ -1,0 +1,21 @@
+{
+  "cases": [
+    {
+      "name": "filter_state",
+      "pass": true
+    },
+    {
+      "name": "drawer_close",
+      "pass": true
+    },
+    {
+      "name": "focus_return",
+      "pass": true
+    },
+    {
+      "name": "source_rights",
+      "pass": true
+    }
+  ],
+  "pass": true
+}

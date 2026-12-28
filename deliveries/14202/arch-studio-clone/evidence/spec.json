@@ -1,0 +1,119 @@
+{
+  "checks": [
+    {
+      "file": "README.md",
+      "pass": true
+    },
+    {
+      "file": "SOURCES.md",
+      "pass": true
+    },
+    {
+      "file": "LICENSES.md",
+      "pass": true
+    },
+    {
+      "file": "LICENSE",
+      "pass": true
+    },
+    {
+      "file": "docs/original-brief.md",
+      "pass": true
+    },
+    {
+      "file": "docs/design-spec.json",
+      "pass": true
+    },
+    {
+      "file": "docs/revision-notes.md",
+      "pass": true
+    },
+    {
+      "file": "src/index.html",
+      "pass": true
+    },
+    {
+      "file": "src/styles/tokens.css",
+      "pass": true
+    },
+    {
+      "file": "src/styles/layout.css",
+      "pass": true
+    },
+    {
+      "file": "src/styles/components.css",
+      "pass": true
+    },
+    {
+      "file": "src/js/app.js",
+      "pass": true
+    },
+    {
+      "file": "assets/reference-desktop.png",
+      "pass": true
+    },
+    {
+      "file": "assets/reference-mobile.png",
+      "pass": true
+    },
+    {
+      "file": "assets/grid-annotations.svg",
+      "pass": true
+    },
+    {
+      "file": "assets/photo-01.webp",
+      "pass": true
+    },
+    {
+      "file": "assets/photo-02.webp",
+      "pass": true
+    },
+    {
+      "file": "assets/photo-03.webp",
+      "pass": true
+    },
+    {
+      "file": "assets/photo-04.webp",
+      "pass": true
+    },
+    {
+      "file": "assets/photo-05.webp",
+      "pass": true
+    },
+    {
+      "file": "rubric/rubric.yaml",
+      "pass": true
+    },
+    {
+      "file": "scripts/render_reference.py",
+      "pass": true
+    },
+    {
+      "name": "desktop_dimensions",
+      "pass": true
+    },
+    {
+      "name": "mobile_dimensions",
+      "pass": true
+    },
+    {
+      "name": "criteria_in_page",
+      "pass": true
+    },
+    {
+      "name": "local_runtime",
+      "pass": true
+    }
+  ],
+  "dimensions": {
+    "desktop": [
+      1440,
+      2400
+    ],
+    "mobile": [
+      390,
+      3200
+    ]
+  },
+  "pass": true
+}

@@ -1,0 +1,28 @@
+version: 1
+fingerprint: arch-studio-concrete-v1
+criteria:
+  visual:
+    - id: V1
+      check: desktop reference is 1440x2400 and mobile reference is 390x3200
+    - id: V2
+      check: page uses ink #1f1f1d, paper #e9e6df, accent #d36743
+    - id: V3
+      check: desktop grid has 12 columns and 24px gap
+    - id: V4
+      check: mobile grid has 4 columns and 18px page padding
+  functional:
+    - id: F1
+      check: All, Residential and Cultural filters toggle aria-pressed and card visibility
+    - id: F2
+      check: project card opens a drawer with title, type, area and place
+    - id: F3
+      check: Escape closes drawer and returns focus to the source card
+    - id: F4
+      check: mobile menu opens with aria-expanded and closes with Escape
+  quantitative:
+    - id: Q1
+      check: six project records are rendered from the local data array
+    - id: Q2
+      check: no external URL, CDN, credential or API reference exists in runtime files
+    - id: Q3
+      check: all assets and scripts are present and non-empty

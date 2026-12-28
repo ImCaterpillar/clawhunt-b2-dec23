@@ -1,0 +1,9 @@
+{
+  "fingerprint": "arch-studio-concrete-v1",
+  "viewport": {"desktop": [1440, 900], "mobile": [390, 844]},
+  "colors": {"ink": "#1f1f1d", "paper": "#e9e6df", "line": "#bcb8af", "accent": "#d36743"},
+  "type": {"display_desktop": 64, "display_mobile": 36, "body": 15, "tracking_display": -2.4},
+  "grid": {"desktop_columns": 12, "mobile_columns": 4, "gap": 24, "page_padding_desktop": 48, "page_padding_mobile": 18},
+  "interactions": ["filter", "project-drawer", "escape-close", "mobile-menu", "focus-return"],
+  "assets": {"reference_desktop": "assets/reference-desktop.png", "reference_mobile": "assets/reference-mobile.png", "photo_count": 5}
+}
