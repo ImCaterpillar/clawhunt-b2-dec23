@@ -1,0 +1,33 @@
+# 订单 #14278 独立复跑日志（脱敏）
+
+# 版本：V1 固定资产 order-14278.zip（SHA-256 bd70845ede...；前 12 位 bd70845ede；117 个文件）
+# 运行日期：2027-01-02（UTC+08:00）
+# 运行方式：在干净解包副本根目录执行；未修改源码、数据或证据
+# 环境（本次独立复跑）：
+#   OS: Microsoft Windows 11 家庭版 中文版 (10.0.26200)
+#   Node.js: v24.16.0
+#   npm: 11.13.0
+#   Python: 3.12.3
+# 原交付基线（README.md L27、L83；evidence/browser.json）：
+#   macOS；Node.js 20.18.1；npm 10.8.2；ES2022；Three.js 0.170.0；Vite 6.0.5；Playwright 1.49.0；Chromium 131.0.6778.33
+
+## 1) 时间轴与随包证据复核
+
+$ node rubric/verify.mjs --package .
+EXIT_CODE: 0
+{"mutant":"reference","score":100,"scorePass":true,"hardFailures":[],"pass":true,"failed":[],"cutError":0,"maxForced":0,"mutations":[{"name":"cut","score":84,"failed":["Q02"],"exitCode":1},{"name":"collision","score":84,"failed":["F06"],"exitCode":1}],"coverage":{"named":29,"requirements":20,"criteria":25,"mapped":20}}
+
+## 2) 来源与授权核对
+
+$ node tests/audit-rights.mjs --root .
+EXIT_CODE: 0
+{"technicalPass":true,"verifiedGrant":true,"clearance":"verified","total":116,"registered":116,"coverage":1,"projectOrigin":"unverified","scope":"本题交付文件，不含安装目录、临时构建及本报告。仅核对随包许可和来源声明，不认证真实项目来源、原创归属或自然人身份。","method":"核对来源、许可全文摘要、适用文件、用途、锁定依赖、离线页、图标路径和分镜绘制结果。外链、品牌及敏感信息按规则筛查，图形内容另行目视核对。","suspect":{"remote":[],"models":[],"brands":[],"restricted":[],"confidential":[]},"issues":[],"checks":50,"negativeTests":{"count":32,"failed":[]}}
+
+## 3) 页面直接查看（操作说明，不计入以上退出码）
+
+# 解压 V1 后，在同一目录用浏览器直接打开 preview.html（离线单页）。
+# 按 README.md L7-L8：开场停在四材分解图；点「循轴入榫」从 8 秒纵剖看起，
+# 把时间尺拖到 10 秒（四个榫头各已进入 45 毫米，还差 63 毫米合肩）；
+# 点「攒边合框」再拖到 14.5 秒（检查复原的眼口上壁、左前角接缝和 240 × 240 毫米外框）。
+
+# 本次实跑范围：第 1)、2) 项 Node 复核；第 3) 项为页面复核步骤。
