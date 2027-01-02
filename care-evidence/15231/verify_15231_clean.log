@@ -1,0 +1,39 @@
+# Order 15231 - clean independent verification log (sanitized)
+RUN_AT: 2027-01-02T17:37:07+08:00
+HOST_ENV:
+  OS: Windows 11 家庭版 中文版 (NT 10.0.26200.0, x64)
+  Node: v24.16.0
+  npm: 11.13.0
+  Python: 3.12.3
+DELIVERY_BASELINE (README.md L33):
+  macOS arm64; Node.js 20.18.1; npm 10.8.2; ES2022; Three.js 0.170.0; Vite 6.0.5; Playwright 1.49.0; Chromium Headless Shell 131.0.6778.33; WebGL 2 required
+ARTIFACT: order-15231.zip (8060280 bytes; tag order-15231-1b736c06b5; SHA-256 1b736c06b591298e8fea0c2cff6346b625d9b774121384223dcf8720e90a9a9e)
+WORKDIR: fresh clean unpack copy (86 files); original delivery unpack left untouched
+NOTE: node tests/verify-package.mjs rewrites evidence/verification.json inside the clean copy (README.md L64); the clean copy is disposable.
+
+[1] Verify evidence/SHA256SUMS (85 entries; list itself excluded per README.md L64)
+CMD: python -X utf8 (hashlib.sha256 check of every listed entry; macOS/Linux equivalent: shasum -a 256 -c evidence/SHA256SUMS)
+EXIT_CODE: 0
+OUTPUT:
+SHA256SUMS entries=85 matched=85 mismatched=0
+bad=[]
+total_files=86
+
+[2] Run package structural / trace / rights verification
+CMD: node tests/verify-package.mjs --trace --rights
+EXIT_CODE: 0
+DURATION_SEC: 0.11
+OUTPUT:
+20/20 requirements, 24/24 tests, 17 rubric items, both directions
+Rights scan: 16 files, 0 findings
+24/24 named files and 32 supporting files verified
+
+[3] Read package evidence scores
+CMD: parse evidence/score.json and evidence/mutation.json
+OUTPUT:
+evidence/score.json: total=100 threshold=85 pass=true
+evidence/mutation.json: baseline=100 variant.total=68 variant.threshold=85 variant.pass=false tests=24 passed=20 failedTests=["T08", "T09", "T11", "T21"]
+
+[4] Offline single-page artifact
+play.html: 564,693 bytes; scripts/styles inlined; open in a WebGL 2 browser without network (README.md L3); default seed 417 (README.md L16); duration = logical frames / 60 (README.md L65)
+
